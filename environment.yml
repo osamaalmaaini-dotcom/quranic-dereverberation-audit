@@ -1,0 +1,32 @@
+name: quranic-audit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.21
+  - pip
+  - pip:
+      - numpy==2.0.1
+      - scipy==1.15.3
+      - librosa==0.11.0
+      - soundfile==0.14.0
+      - scikit-learn==1.7.2
+      - statsmodels==0.15.0
+      - pandas==2.3.3
+      - torch==2.5.1
+      - torchaudio==2.5.1
+      - nara_wpe==0.0.11
+      - panns_inference==0.1.1
+      - torchlibrosa==0.1.0
+      - torchmetrics==1.9.0
+      - onnxruntime==1.23.2
+      - pesq==0.0.4
+      - pystoi==0.4.1
+      - transformers==5.17.0
+      - huggingface_hub==1.33.0
+      - matplotlib==3.10.9
+      - pyroomacoustics==0.10.1
+      - ruptures==1.1.10
+# not on PyPI (install after creating the environment):
+#   pip install https://github.com/detly/gammatone/archive/master.zip
+#   pip install --no-deps https://github.com/jfsantos/SRMRpy/archive/master.zip
+# torch: install the CUDA build that matches your driver, same version as above.

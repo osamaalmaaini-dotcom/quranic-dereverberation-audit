@@ -1,0 +1,774 @@
+{
+ "set_a": [
+  {
+   "filename": "R000_S5_Surah_098_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_098_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya1.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_098_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_098_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_098_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_098_Aya1_C3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya2-3.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya2-3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya4.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya4.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_098_Aya4.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya5.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya5_C1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya5_C2.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_098_Aya5_C1.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_098_Aya5_C2.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya5.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_098_Aya5.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya5_C3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya6_C1.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_098_Aya6_C1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya6_C1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya6_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya6_C2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_098_Aya6_C2.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya6.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_098_Aya6.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya6_C3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya7_C1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya7_C2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_098_Aya7.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_098_Aya7.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_098_Aya7.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya7.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya8_C1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya8_C2.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya8_C1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_098_Aya8_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya8_C3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya8_C5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_098_Aya8_C4.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_098_Aya8.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C7.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C1.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_066_Aya8_C1.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_066_Aya8_C2..wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C4.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_066_Aya8_C5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_066_Aya8_C6.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_066_Aya8_C6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_105_Aya1.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_105_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_105_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_105_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_105_Aya2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_105_Aya2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_105_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_105_Aya3.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_105_Aya3.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_105_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_105_Aya4.wav"
+  },
+  {
+   "filename": "R000_S9_Surah_105_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_105_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_094_Aya1.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_094_Aya2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya3.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_094_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya5.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_094_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya6.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_094_Aya6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_094_Aya7-8.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_113_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_113_Aya1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_113_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_113_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_113_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_113_Aya3.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_113_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_113_Aya5.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_113_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_113_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_103_Aya2.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_103_Aya2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_103_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_103_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_103_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_103_Aya1_C2.wav"
+  }
+ ],
+ "set_b": [
+  {
+   "filename": "R000_S1_Surah_101_Aya1.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_101_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_101_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_101_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya2-4.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_101_Aya2-4.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_101_Aya2-4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya7.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_101_Aya7.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya8.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_101_Aya8.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya9.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_101_Aya9.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_101_Aya9.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya10.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_101_Aya10.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_101_Aya10.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_101_Aya11.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_101_Aya11.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_101_Aya2-4.wav"
+  },
+  {
+   "filename": "R000_S10_Surah_101_Aya2-4.wav"
+  },
+  {
+   "filename": "R000_S10_Surah_101_Aya7.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_109_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_109_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_109_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya3.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_109_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya4.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_109_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya5.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_109_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_109_Aya6.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_109_Aya6.wav"
+  },
+  {
+   "filename": "R000_S9_Surah_109_Aya6.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_109_Aya6.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_114_Aya1.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_114_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_114_Aya1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_114_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_114_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_114_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_114_Aya2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_114_Aya3.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_114_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_114_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_114_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_114_Aya6.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_114_Aya6.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_114_Aya6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_097_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_097_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_097_Aya2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_097_Aya2.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_097_Aya2.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_097_Aya3.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_097_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_097_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_097_Aya4.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_097_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_097_Aya5.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_097_Aya5.wav"
+  },
+  {
+   "filename": "R000_S10_Surah_097_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_111_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_111_Aya1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_111_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_111_Aya2.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_111_Aya2.wav"
+  },
+  {
+   "filename": "R000_S6_Surah_111_Aya2.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_111_Aya2.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_111_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_111_Aya3.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_111_Aya3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_111_Aya4.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_111_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_111_Aya5.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_095_Aya1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya2-3.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya4.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_095_Aya4.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya5.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_095_Aya5.wav"
+  },
+  {
+   "filename": "R000_S2_Surah_095_Aya6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya6.wav"
+  },
+  {
+   "filename": "R000_S3_Surah_095_Aya6.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_095_Aya6.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_095_Aya7-8.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_110_Aya1.wav"
+  },
+  {
+   "filename": "R000_S7_Surah_110_Aya1.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_110_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_110_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_110_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_110_Aya2-3_C1.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_110_Aya2-3_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_112_Aya1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_112_Aya1_C1.wav"
+  },
+  {
+   "filename": "R000_S4_Surah_112_Aya1_C2.wav"
+  },
+  {
+   "filename": "R000_S1_Surah_112_Aya2-3.wav"
+  },
+  {
+   "filename": "R000_S8_Surah_112_Aya4.wav"
+  },
+  {
+   "filename": "R000_S5_Surah_112_Aya4.wav"
+  }
+ ],
+ "primary": [
+  {
+   "filename": "segment-01.wav"
+  },
+  {
+   "filename": "segment-02.wav"
+  },
+  {
+   "filename": "segment-03.wav"
+  },
+  {
+   "filename": "segment-04.wav"
+  },
+  {
+   "filename": "segment-05.wav"
+  },
+  {
+   "filename": "segment-06.wav"
+  },
+  {
+   "filename": "segment-07.wav"
+  },
+  {
+   "filename": "segment-08.wav"
+  },
+  {
+   "filename": "segment-09.wav"
+  },
+  {
+   "filename": "segment-10.wav"
+  },
+  {
+   "filename": "segment-11.wav"
+  },
+  {
+   "filename": "segment-12.wav"
+  },
+  {
+   "filename": "segment-13.wav"
+  },
+  {
+   "filename": "segment-14.wav"
+  },
+  {
+   "filename": "segment-15.wav"
+  },
+  {
+   "filename": "segment-16.wav"
+  },
+  {
+   "filename": "segment-17.wav"
+  },
+  {
+   "filename": "segment-18.wav"
+  },
+  {
+   "filename": "segment-19.wav"
+  },
+  {
+   "filename": "segment-20.wav"
+  },
+  {
+   "filename": "segment-21.wav"
+  },
+  {
+   "filename": "segment-22.wav"
+  },
+  {
+   "filename": "segment-23.wav"
+  },
+  {
+   "filename": "segment-24.wav"
+  },
+  {
+   "filename": "segment-25.wav"
+  },
+  {
+   "filename": "segment-26.wav"
+  },
+  {
+   "filename": "segment-27.wav"
+  },
+  {
+   "filename": "segment-28.wav"
+  },
+  {
+   "filename": "segment-29.wav"
+  },
+  {
+   "filename": "segment-30.wav"
+  },
+  {
+   "filename": "segment-31.wav"
+  },
+  {
+   "filename": "segment-32.wav"
+  },
+  {
+   "filename": "segment-33.wav"
+  },
+  {
+   "filename": "segment-34.wav"
+  },
+  {
+   "filename": "segment-35.wav"
+  },
+  {
+   "filename": "segment-36.wav"
+  },
+  {
+   "filename": "segment-37.wav"
+  },
+  {
+   "filename": "segment-38.wav"
+  },
+  {
+   "filename": "segment-39.wav"
+  },
+  {
+   "filename": "segment-40.wav"
+  },
+  {
+   "filename": "segment-41.wav"
+  },
+  {
+   "filename": "segment-42.wav"
+  },
+  {
+   "filename": "segment-43.wav"
+  },
+  {
+   "filename": "segment-44.wav"
+  },
+  {
+   "filename": "segment-45.wav"
+  },
+  {
+   "filename": "segment-46.wav"
+  },
+  {
+   "filename": "segment-47.wav"
+  },
+  {
+   "filename": "segment-48.wav"
+  }
+ ],
+ "synthetic_sources": [
+  "R000_S1_Surah_111_Aya1.wav",
+  "R000_S6_Surah_098_Aya7.wav",
+  "R000_S2_Surah_098_Aya7.wav",
+  "R000_S4_Surah_098_Aya6.wav",
+  "R000_S1_Surah_095_Aya2-3.wav",
+  "R000_S6_Surah_098_Aya2-3.wav",
+  "R000_S8_Surah_103_Aya2.wav",
+  "R000_S1_Surah_098_Aya8_C4.wav"
+ ]
+}

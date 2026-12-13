@@ -1,0 +1,8621 @@
+{
+  "predictions": {
+    "written_at": "2026-12-04T20:41:12.405840",
+    "items": {
+      "S1_implementation": "System A as implemented here reproduces published_pipeline.our_algorithm exactly (np.array_equal) on every item. If not, the run stops and no instrument result is computed.",
+      "S2_premise": "The energy of N_A exceeds that of N_B, and the log ratio 10*log10(sum N_A^2 / sum N_B^2) rises with RT60 (source-clustered OLS on RT60, slope > 0, 95% CI excluding 0). Reported in every case.",
+      "H1_primary": "CNN: the RT60 slope of B is smaller than that of A. acc ~ rt60_c * sys on stacked A and B rows, errors clustered by source (G = 48), t with G-1 df; H1 holds if the 95% CI of rt60_c:sys (B minus A) lies entirely below 0.",
+      "H2_secondary": "CNN: B's RT60 slope has a 95% CI that includes 0.",
+      "P_probe": "H1 and H2 repeated with the frozen PANNs probe; reported as agreement or disagreement.",
+      "X_descriptive": "Slopes per corpus and per room; A and B slopes as fractions of the oracle's (oracle rows reused from replication24 and dereverb24, gain 0); overall accuracy of A and B."
+    },
+    "error_model": "OLS acc ~ rt60_c on seed-averaged per-recording accuracy (all items gain 0), errors clustered by source, t with G-1 df. Difference test: acc ~ rt60_c * sys on stacked rows, same clustering.",
+    "decision_rule": "S1 fails: no result is reported; the implementation is fixed and the run repeated from scratch. H1 holds: the paper reports, as a pre-specified causal test, that the pipeline's response to reverberation arises from late-tail energy entering Stage 2's noise estimate. H1 fails: the paper reports that removing the tail from the estimate did not reduce the RT60 response, so it does not come (only) from the estimator. dereverb24 is reported in the paper in either case. Nothing is re-run with changed settings as confirmatory."
+  },
+  "parameters": {
+    "corpora": [
+      "replication24 (gain 0)",
+      "dereverb24"
+    ],
+    "source_offset": 24,
+    "rt60_levels": [
+      0.3,
+      0.6,
+      0.9,
+      1.2,
+      1.5
+    ],
+    "early_ms": 50.0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      42,
+      123,
+      777,
+      2024,
+      999999
+    ],
+    "stage2": {
+      "quantile": 15,
+      "alpha": 2.0,
+      "beta": 0.001
+    }
+  },
+  "S1": {
+    "done": true,
+    "n_items": 240,
+    "n_mismatch": 0,
+    "max_abs_diff": 0.0,
+    "examples": [],
+    "holds": true
+  },
+  "S2_rows": [
+    {
+      "corpus": "replication24",
+      "source": 0,
+      "rt60": 0.3,
+      "log_ratio_db": 0.4576266989055985
+    },
+    {
+      "corpus": "replication24",
+      "source": 0,
+      "rt60": 0.6,
+      "log_ratio_db": 1.363326591683491
+    },
+    {
+      "corpus": "replication24",
+      "source": 0,
+      "rt60": 0.9,
+      "log_ratio_db": 2.306024107709614
+    },
+    {
+      "corpus": "replication24",
+      "source": 0,
+      "rt60": 1.2,
+      "log_ratio_db": 3.5213638987680422
+    },
+    {
+      "corpus": "replication24",
+      "source": 0,
+      "rt60": 1.5,
+      "log_ratio_db": 5.7609711538442205
+    },
+    {
+      "corpus": "replication24",
+      "source": 1,
+      "rt60": 0.3,
+      "log_ratio_db": -0.015105072933744981
+    },
+    {
+      "corpus": "replication24",
+      "source": 1,
+      "rt60": 0.6,
+      "log_ratio_db": 0.677160492518441
+    },
+    {
+      "corpus": "replication24",
+      "source": 1,
+      "rt60": 0.9,
+      "log_ratio_db": 2.152763979656399
+    },
+    {
+      "corpus": "replication24",
+      "source": 1,
+      "rt60": 1.2,
+      "log_ratio_db": 4.7970783968928075
+    },
+    {
+      "corpus": "replication24",
+      "source": 1,
+      "rt60": 1.5,
+      "log_ratio_db": 8.717193164443323
+    },
+    {
+      "corpus": "replication24",
+      "source": 2,
+      "rt60": 0.3,
+      "log_ratio_db": 0.7817235628348375
+    },
+    {
+      "corpus": "replication24",
+      "source": 2,
+      "rt60": 0.6,
+      "log_ratio_db": 1.8878466729588546
+    },
+    {
+      "corpus": "replication24",
+      "source": 2,
+      "rt60": 0.9,
+      "log_ratio_db": 3.134890845495325
+    },
+    {
+      "corpus": "replication24",
+      "source": 2,
+      "rt60": 1.2,
+      "log_ratio_db": 4.3302218729203465
+    },
+    {
+      "corpus": "replication24",
+      "source": 2,
+      "rt60": 1.5,
+      "log_ratio_db": 5.370452055368884
+    },
+    {
+      "corpus": "replication24",
+      "source": 3,
+      "rt60": 0.3,
+      "log_ratio_db": -0.39273638882901096
+    },
+    {
+      "corpus": "replication24",
+      "source": 3,
+      "rt60": 0.6,
+      "log_ratio_db": 0.04236157566806428
+    },
+    {
+      "corpus": "replication24",
+      "source": 3,
+      "rt60": 0.9,
+      "log_ratio_db": 1.7162568446904474
+    },
+    {
+      "corpus": "replication24",
+      "source": 3,
+      "rt60": 1.2,
+      "log_ratio_db": 3.3494524331703417
+    },
+    {
+      "corpus": "replication24",
+      "source": 3,
+      "rt60": 1.5,
+      "log_ratio_db": 5.028660586886678
+    },
+    {
+      "corpus": "replication24",
+      "source": 4,
+      "rt60": 0.3,
+      "log_ratio_db": 0.49956381529341926
+    },
+    {
+      "corpus": "replication24",
+      "source": 4,
+      "rt60": 0.6,
+      "log_ratio_db": 1.9667578923156954
+    },
+    {
+      "corpus": "replication24",
+      "source": 4,
+      "rt60": 0.9,
+      "log_ratio_db": 3.1914630464017444
+    },
+    {
+      "corpus": "replication24",
+      "source": 4,
+      "rt60": 1.2,
+      "log_ratio_db": 5.129782270728547
+    },
+    {
+      "corpus": "replication24",
+      "source": 4,
+      "rt60": 1.5,
+      "log_ratio_db": 9.165506354542392
+    },
+    {
+      "corpus": "replication24",
+      "source": 5,
+      "rt60": 0.3,
+      "log_ratio_db": 0.27108122669684304
+    },
+    {
+      "corpus": "replication24",
+      "source": 5,
+      "rt60": 0.6,
+      "log_ratio_db": 2.101830160232036
+    },
+    {
+      "corpus": "replication24",
+      "source": 5,
+      "rt60": 0.9,
+      "log_ratio_db": 5.0305447800470295
+    },
+    {
+      "corpus": "replication24",
+      "source": 5,
+      "rt60": 1.2,
+      "log_ratio_db": 9.739615943638048
+    },
+    {
+      "corpus": "replication24",
+      "source": 5,
+      "rt60": 1.5,
+      "log_ratio_db": 14.59948752380628
+    },
+    {
+      "corpus": "replication24",
+      "source": 6,
+      "rt60": 0.3,
+      "log_ratio_db": 0.7152227461440361
+    },
+    {
+      "corpus": "replication24",
+      "source": 6,
+      "rt60": 0.6,
+      "log_ratio_db": 2.9046857755096047
+    },
+    {
+      "corpus": "replication24",
+      "source": 6,
+      "rt60": 0.9,
+      "log_ratio_db": 6.205674974635632
+    },
+    {
+      "corpus": "replication24",
+      "source": 6,
+      "rt60": 1.2,
+      "log_ratio_db": 11.103082152908286
+    },
+    {
+      "corpus": "replication24",
+      "source": 6,
+      "rt60": 1.5,
+      "log_ratio_db": 16.65663465624929
+    },
+    {
+      "corpus": "replication24",
+      "source": 7,
+      "rt60": 0.3,
+      "log_ratio_db": 0.16182789203818693
+    },
+    {
+      "corpus": "replication24",
+      "source": 7,
+      "rt60": 0.6,
+      "log_ratio_db": 1.3697261223341008
+    },
+    {
+      "corpus": "replication24",
+      "source": 7,
+      "rt60": 0.9,
+      "log_ratio_db": 3.41460339453098
+    },
+    {
+      "corpus": "replication24",
+      "source": 7,
+      "rt60": 1.2,
+      "log_ratio_db": 6.840788374478564
+    },
+    {
+      "corpus": "replication24",
+      "source": 7,
+      "rt60": 1.5,
+      "log_ratio_db": 11.151841046332816
+    },
+    {
+      "corpus": "replication24",
+      "source": 8,
+      "rt60": 0.3,
+      "log_ratio_db": 0.09393270351871846
+    },
+    {
+      "corpus": "replication24",
+      "source": 8,
+      "rt60": 0.6,
+      "log_ratio_db": 1.9186658350835835
+    },
+    {
+      "corpus": "replication24",
+      "source": 8,
+      "rt60": 0.9,
+      "log_ratio_db": 3.9608649400762546
+    },
+    {
+      "corpus": "replication24",
+      "source": 8,
+      "rt60": 1.2,
+      "log_ratio_db": 8.015195669999585
+    },
+    {
+      "corpus": "replication24",
+      "source": 8,
+      "rt60": 1.5,
+      "log_ratio_db": 12.873878910256856
+    },
+    {
+      "corpus": "replication24",
+      "source": 9,
+      "rt60": 0.3,
+      "log_ratio_db": -0.04143077275649787
+    },
+    {
+      "corpus": "replication24",
+      "source": 9,
+      "rt60": 0.6,
+      "log_ratio_db": 0.8304902151352453
+    },
+    {
+      "corpus": "replication24",
+      "source": 9,
+      "rt60": 0.9,
+      "log_ratio_db": 4.184715985583552
+    },
+    {
+      "corpus": "replication24",
+      "source": 9,
+      "rt60": 1.2,
+      "log_ratio_db": 9.102769326262967
+    },
+    {
+      "corpus": "replication24",
+      "source": 9,
+      "rt60": 1.5,
+      "log_ratio_db": 13.079197539102218
+    },
+    {
+      "corpus": "replication24",
+      "source": 10,
+      "rt60": 0.3,
+      "log_ratio_db": 0.08174708100702857
+    },
+    {
+      "corpus": "replication24",
+      "source": 10,
+      "rt60": 0.6,
+      "log_ratio_db": 0.3793400768754396
+    },
+    {
+      "corpus": "replication24",
+      "source": 10,
+      "rt60": 0.9,
+      "log_ratio_db": 1.8910428072758783
+    },
+    {
+      "corpus": "replication24",
+      "source": 10,
+      "rt60": 1.2,
+      "log_ratio_db": 3.345482345185578
+    },
+    {
+      "corpus": "replication24",
+      "source": 10,
+      "rt60": 1.5,
+      "log_ratio_db": 4.399995743838041
+    },
+    {
+      "corpus": "replication24",
+      "source": 11,
+      "rt60": 0.3,
+      "log_ratio_db": 0.35921592974910965
+    },
+    {
+      "corpus": "replication24",
+      "source": 11,
+      "rt60": 0.6,
+      "log_ratio_db": 1.1214483233173973
+    },
+    {
+      "corpus": "replication24",
+      "source": 11,
+      "rt60": 0.9,
+      "log_ratio_db": 1.795239442925927
+    },
+    {
+      "corpus": "replication24",
+      "source": 11,
+      "rt60": 1.2,
+      "log_ratio_db": 3.2040391374868697
+    },
+    {
+      "corpus": "replication24",
+      "source": 11,
+      "rt60": 1.5,
+      "log_ratio_db": 4.579216642042399
+    },
+    {
+      "corpus": "replication24",
+      "source": 12,
+      "rt60": 0.3,
+      "log_ratio_db": 0.2521324929551982
+    },
+    {
+      "corpus": "replication24",
+      "source": 12,
+      "rt60": 0.6,
+      "log_ratio_db": 1.1552877824640644
+    },
+    {
+      "corpus": "replication24",
+      "source": 12,
+      "rt60": 0.9,
+      "log_ratio_db": 3.072014537880871
+    },
+    {
+      "corpus": "replication24",
+      "source": 12,
+      "rt60": 1.2,
+      "log_ratio_db": 6.584960141399858
+    },
+    {
+      "corpus": "replication24",
+      "source": 12,
+      "rt60": 1.5,
+      "log_ratio_db": 11.59515710332233
+    },
+    {
+      "corpus": "replication24",
+      "source": 13,
+      "rt60": 0.3,
+      "log_ratio_db": 0.6931241187718323
+    },
+    {
+      "corpus": "replication24",
+      "source": 13,
+      "rt60": 0.6,
+      "log_ratio_db": 1.9647248464684552
+    },
+    {
+      "corpus": "replication24",
+      "source": 13,
+      "rt60": 0.9,
+      "log_ratio_db": 3.2952417361309694
+    },
+    {
+      "corpus": "replication24",
+      "source": 13,
+      "rt60": 1.2,
+      "log_ratio_db": 4.005461365978762
+    },
+    {
+      "corpus": "replication24",
+      "source": 13,
+      "rt60": 1.5,
+      "log_ratio_db": 4.8187325619500285
+    },
+    {
+      "corpus": "replication24",
+      "source": 14,
+      "rt60": 0.3,
+      "log_ratio_db": 0.23255555097149636
+    },
+    {
+      "corpus": "replication24",
+      "source": 14,
+      "rt60": 0.6,
+      "log_ratio_db": 2.121850101832244
+    },
+    {
+      "corpus": "replication24",
+      "source": 14,
+      "rt60": 0.9,
+      "log_ratio_db": 4.624890585364248
+    },
+    {
+      "corpus": "replication24",
+      "source": 14,
+      "rt60": 1.2,
+      "log_ratio_db": 9.0088366061674
+    },
+    {
+      "corpus": "replication24",
+      "source": 14,
+      "rt60": 1.5,
+      "log_ratio_db": 13.546566654542612
+    },
+    {
+      "corpus": "replication24",
+      "source": 15,
+      "rt60": 0.3,
+      "log_ratio_db": 0.6801013592937039
+    },
+    {
+      "corpus": "replication24",
+      "source": 15,
+      "rt60": 0.6,
+      "log_ratio_db": 2.3339691472792965
+    },
+    {
+      "corpus": "replication24",
+      "source": 15,
+      "rt60": 0.9,
+      "log_ratio_db": 3.5342575041002906
+    },
+    {
+      "corpus": "replication24",
+      "source": 15,
+      "rt60": 1.2,
+      "log_ratio_db": 4.9011063356828535
+    },
+    {
+      "corpus": "replication24",
+      "source": 15,
+      "rt60": 1.5,
+      "log_ratio_db": 5.514977879277044
+    },
+    {
+      "corpus": "replication24",
+      "source": 16,
+      "rt60": 0.3,
+      "log_ratio_db": 0.8463771955313633
+    },
+    {
+      "corpus": "replication24",
+      "source": 16,
+      "rt60": 0.6,
+      "log_ratio_db": 0.9398457967305408
+    },
+    {
+      "corpus": "replication24",
+      "source": 16,
+      "rt60": 0.9,
+      "log_ratio_db": 3.4955147958958497
+    },
+    {
+      "corpus": "replication24",
+      "source": 16,
+      "rt60": 1.2,
+      "log_ratio_db": 8.099941060277825
+    },
+    {
+      "corpus": "replication24",
+      "source": 16,
+      "rt60": 1.5,
+      "log_ratio_db": 12.394282824726162
+    },
+    {
+      "corpus": "replication24",
+      "source": 17,
+      "rt60": 0.3,
+      "log_ratio_db": 0.5978665099796726
+    },
+    {
+      "corpus": "replication24",
+      "source": 17,
+      "rt60": 0.6,
+      "log_ratio_db": 2.668391207094967
+    },
+    {
+      "corpus": "replication24",
+      "source": 17,
+      "rt60": 0.9,
+      "log_ratio_db": 5.668869577029958
+    },
+    {
+      "corpus": "replication24",
+      "source": 17,
+      "rt60": 1.2,
+      "log_ratio_db": 9.30032491175729
+    },
+    {
+      "corpus": "replication24",
+      "source": 17,
+      "rt60": 1.5,
+      "log_ratio_db": 13.113704468324897
+    },
+    {
+      "corpus": "replication24",
+      "source": 18,
+      "rt60": 0.3,
+      "log_ratio_db": 0.3237472798113965
+    },
+    {
+      "corpus": "replication24",
+      "source": 18,
+      "rt60": 0.6,
+      "log_ratio_db": 1.8137732525844072
+    },
+    {
+      "corpus": "replication24",
+      "source": 18,
+      "rt60": 0.9,
+      "log_ratio_db": 4.66565297432394
+    },
+    {
+      "corpus": "replication24",
+      "source": 18,
+      "rt60": 1.2,
+      "log_ratio_db": 9.201430002736883
+    },
+    {
+      "corpus": "replication24",
+      "source": 18,
+      "rt60": 1.5,
+      "log_ratio_db": 14.040977096005076
+    },
+    {
+      "corpus": "replication24",
+      "source": 19,
+      "rt60": 0.3,
+      "log_ratio_db": 0.23307473366905412
+    },
+    {
+      "corpus": "replication24",
+      "source": 19,
+      "rt60": 0.6,
+      "log_ratio_db": 2.090403633228954
+    },
+    {
+      "corpus": "replication24",
+      "source": 19,
+      "rt60": 0.9,
+      "log_ratio_db": 4.223996766583099
+    },
+    {
+      "corpus": "replication24",
+      "source": 19,
+      "rt60": 1.2,
+      "log_ratio_db": 8.515576513421033
+    },
+    {
+      "corpus": "replication24",
+      "source": 19,
+      "rt60": 1.5,
+      "log_ratio_db": 12.781503351004718
+    },
+    {
+      "corpus": "replication24",
+      "source": 20,
+      "rt60": 0.3,
+      "log_ratio_db": 0.5183270423923754
+    },
+    {
+      "corpus": "replication24",
+      "source": 20,
+      "rt60": 0.6,
+      "log_ratio_db": 3.023430576228173
+    },
+    {
+      "corpus": "replication24",
+      "source": 20,
+      "rt60": 0.9,
+      "log_ratio_db": 6.3841375051580185
+    },
+    {
+      "corpus": "replication24",
+      "source": 20,
+      "rt60": 1.2,
+      "log_ratio_db": 11.618158922127686
+    },
+    {
+      "corpus": "replication24",
+      "source": 20,
+      "rt60": 1.5,
+      "log_ratio_db": 16.938492366534877
+    },
+    {
+      "corpus": "replication24",
+      "source": 21,
+      "rt60": 0.3,
+      "log_ratio_db": 0.37260181733118947
+    },
+    {
+      "corpus": "replication24",
+      "source": 21,
+      "rt60": 0.6,
+      "log_ratio_db": 1.0433966979088125
+    },
+    {
+      "corpus": "replication24",
+      "source": 21,
+      "rt60": 0.9,
+      "log_ratio_db": 2.6301618327855687
+    },
+    {
+      "corpus": "replication24",
+      "source": 21,
+      "rt60": 1.2,
+      "log_ratio_db": 5.354990355480047
+    },
+    {
+      "corpus": "replication24",
+      "source": 21,
+      "rt60": 1.5,
+      "log_ratio_db": 9.02800910562079
+    },
+    {
+      "corpus": "replication24",
+      "source": 22,
+      "rt60": 0.3,
+      "log_ratio_db": -0.165881585281433
+    },
+    {
+      "corpus": "replication24",
+      "source": 22,
+      "rt60": 0.6,
+      "log_ratio_db": 0.0647204887796496
+    },
+    {
+      "corpus": "replication24",
+      "source": 22,
+      "rt60": 0.9,
+      "log_ratio_db": 0.34967039740685596
+    },
+    {
+      "corpus": "replication24",
+      "source": 22,
+      "rt60": 1.2,
+      "log_ratio_db": 0.9120717405873529
+    },
+    {
+      "corpus": "replication24",
+      "source": 22,
+      "rt60": 1.5,
+      "log_ratio_db": 1.1216813949240743
+    },
+    {
+      "corpus": "replication24",
+      "source": 23,
+      "rt60": 0.3,
+      "log_ratio_db": 0.297376181669606
+    },
+    {
+      "corpus": "replication24",
+      "source": 23,
+      "rt60": 0.6,
+      "log_ratio_db": 3.5074363413840692
+    },
+    {
+      "corpus": "replication24",
+      "source": 23,
+      "rt60": 0.9,
+      "log_ratio_db": 7.028258667764899
+    },
+    {
+      "corpus": "replication24",
+      "source": 23,
+      "rt60": 1.2,
+      "log_ratio_db": 8.846038552951057
+    },
+    {
+      "corpus": "replication24",
+      "source": 23,
+      "rt60": 1.5,
+      "log_ratio_db": 10.133367622311422
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 24,
+      "rt60": 0.3,
+      "log_ratio_db": 0.4639370270857232
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 24,
+      "rt60": 0.6,
+      "log_ratio_db": 1.8775877485862873
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 24,
+      "rt60": 0.9,
+      "log_ratio_db": 3.6298744867951953
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 24,
+      "rt60": 1.2,
+      "log_ratio_db": 4.94322596107845
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 24,
+      "rt60": 1.5,
+      "log_ratio_db": 6.196489934922128
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 25,
+      "rt60": 0.3,
+      "log_ratio_db": 1.1862049685888296
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 25,
+      "rt60": 0.6,
+      "log_ratio_db": 2.61801009076595
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 25,
+      "rt60": 0.9,
+      "log_ratio_db": 4.027171696778979
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 25,
+      "rt60": 1.2,
+      "log_ratio_db": 7.154977567446377
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 25,
+      "rt60": 1.5,
+      "log_ratio_db": 11.034982351555113
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 26,
+      "rt60": 0.3,
+      "log_ratio_db": 0.2258581758170305
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 26,
+      "rt60": 0.6,
+      "log_ratio_db": 1.921314964645057
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 26,
+      "rt60": 0.9,
+      "log_ratio_db": 4.307390612640696
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 26,
+      "rt60": 1.2,
+      "log_ratio_db": 7.237665837543235
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 26,
+      "rt60": 1.5,
+      "log_ratio_db": 10.699376032640089
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 27,
+      "rt60": 0.3,
+      "log_ratio_db": -0.144715675311407
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 27,
+      "rt60": 0.6,
+      "log_ratio_db": 1.4489836537529366
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 27,
+      "rt60": 0.9,
+      "log_ratio_db": 4.049183000092115
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 27,
+      "rt60": 1.2,
+      "log_ratio_db": 7.509396782163864
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 27,
+      "rt60": 1.5,
+      "log_ratio_db": 10.8406299794256
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 28,
+      "rt60": 0.3,
+      "log_ratio_db": 0.23836133605824145
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 28,
+      "rt60": 0.6,
+      "log_ratio_db": 1.963007733194798
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 28,
+      "rt60": 0.9,
+      "log_ratio_db": 5.479035039998001
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 28,
+      "rt60": 1.2,
+      "log_ratio_db": 9.447983096129555
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 28,
+      "rt60": 1.5,
+      "log_ratio_db": 12.909891624583
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 29,
+      "rt60": 0.3,
+      "log_ratio_db": 0.36542408176931834
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 29,
+      "rt60": 0.6,
+      "log_ratio_db": 1.8133579422188815
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 29,
+      "rt60": 0.9,
+      "log_ratio_db": 3.2468400131667776
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 29,
+      "rt60": 1.2,
+      "log_ratio_db": 4.684477660311776
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 29,
+      "rt60": 1.5,
+      "log_ratio_db": 5.866525499297027
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 30,
+      "rt60": 0.3,
+      "log_ratio_db": 0.6177575413282366
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 30,
+      "rt60": 0.6,
+      "log_ratio_db": 2.083793777261378
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 30,
+      "rt60": 0.9,
+      "log_ratio_db": 4.295178056552691
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 30,
+      "rt60": 1.2,
+      "log_ratio_db": 6.616847474064799
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 30,
+      "rt60": 1.5,
+      "log_ratio_db": 9.040096023969737
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 31,
+      "rt60": 0.3,
+      "log_ratio_db": -0.060917329906068865
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 31,
+      "rt60": 0.6,
+      "log_ratio_db": 0.01153832631841231
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 31,
+      "rt60": 0.9,
+      "log_ratio_db": 2.0102556535936396
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 31,
+      "rt60": 1.2,
+      "log_ratio_db": 5.315141028995304
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 31,
+      "rt60": 1.5,
+      "log_ratio_db": 8.378994069526147
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 32,
+      "rt60": 0.3,
+      "log_ratio_db": -0.534788163031132
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 32,
+      "rt60": 0.6,
+      "log_ratio_db": 1.8690942038464642
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 32,
+      "rt60": 0.9,
+      "log_ratio_db": 4.3326017672423
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 32,
+      "rt60": 1.2,
+      "log_ratio_db": 6.017200189390847
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 32,
+      "rt60": 1.5,
+      "log_ratio_db": 7.142576385508247
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 33,
+      "rt60": 0.3,
+      "log_ratio_db": 0.1397692275385642
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 33,
+      "rt60": 0.6,
+      "log_ratio_db": 2.4189509125129254
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 33,
+      "rt60": 0.9,
+      "log_ratio_db": 5.27957917447978
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 33,
+      "rt60": 1.2,
+      "log_ratio_db": 9.821329012566169
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 33,
+      "rt60": 1.5,
+      "log_ratio_db": 13.686200980339748
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 34,
+      "rt60": 0.3,
+      "log_ratio_db": 0.017804304068100654
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 34,
+      "rt60": 0.6,
+      "log_ratio_db": 0.880189705022659
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 34,
+      "rt60": 0.9,
+      "log_ratio_db": 2.4257768752900533
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 34,
+      "rt60": 1.2,
+      "log_ratio_db": 5.103833457912081
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 34,
+      "rt60": 1.5,
+      "log_ratio_db": 9.074974212823367
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 35,
+      "rt60": 0.3,
+      "log_ratio_db": 0.0037989866272606283
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 35,
+      "rt60": 0.6,
+      "log_ratio_db": 1.326920460966612
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 35,
+      "rt60": 0.9,
+      "log_ratio_db": 4.752459386602699
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 35,
+      "rt60": 1.2,
+      "log_ratio_db": 10.534479799680398
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 35,
+      "rt60": 1.5,
+      "log_ratio_db": 15.569639435071938
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 36,
+      "rt60": 0.3,
+      "log_ratio_db": -0.36494192502672135
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 36,
+      "rt60": 0.6,
+      "log_ratio_db": 0.6531287191889712
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 36,
+      "rt60": 0.9,
+      "log_ratio_db": 6.391980734294912
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 36,
+      "rt60": 1.2,
+      "log_ratio_db": 12.67753667479868
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 36,
+      "rt60": 1.5,
+      "log_ratio_db": 17.197272017688817
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 37,
+      "rt60": 0.3,
+      "log_ratio_db": 0.2539005633839869
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 37,
+      "rt60": 0.6,
+      "log_ratio_db": 0.9661325536866663
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 37,
+      "rt60": 0.9,
+      "log_ratio_db": 4.240051383341442
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 37,
+      "rt60": 1.2,
+      "log_ratio_db": 9.30242174771555
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 37,
+      "rt60": 1.5,
+      "log_ratio_db": 13.787934256137873
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 38,
+      "rt60": 0.3,
+      "log_ratio_db": 0.48416554070163786
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 38,
+      "rt60": 0.6,
+      "log_ratio_db": 2.929580131098491
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 38,
+      "rt60": 0.9,
+      "log_ratio_db": 6.0698239293956995
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 38,
+      "rt60": 1.2,
+      "log_ratio_db": 10.762719701003542
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 38,
+      "rt60": 1.5,
+      "log_ratio_db": 15.54219013473805
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 39,
+      "rt60": 0.3,
+      "log_ratio_db": 0.09425149926527142
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 39,
+      "rt60": 0.6,
+      "log_ratio_db": 1.923786213196606
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 39,
+      "rt60": 0.9,
+      "log_ratio_db": 5.723957563417354
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 39,
+      "rt60": 1.2,
+      "log_ratio_db": 9.157681716784364
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 39,
+      "rt60": 1.5,
+      "log_ratio_db": 11.875325102517023
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 40,
+      "rt60": 0.3,
+      "log_ratio_db": 0.22196546794410302
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 40,
+      "rt60": 0.6,
+      "log_ratio_db": 1.09019817056607
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 40,
+      "rt60": 0.9,
+      "log_ratio_db": 3.014849455899704
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 40,
+      "rt60": 1.2,
+      "log_ratio_db": 6.345099124321608
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 40,
+      "rt60": 1.5,
+      "log_ratio_db": 10.460220146249181
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 41,
+      "rt60": 0.3,
+      "log_ratio_db": -0.2097715603352417
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 41,
+      "rt60": 0.6,
+      "log_ratio_db": 1.4977312811600287
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 41,
+      "rt60": 0.9,
+      "log_ratio_db": 3.2129763931852295
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 41,
+      "rt60": 1.2,
+      "log_ratio_db": 4.632534961252096
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 41,
+      "rt60": 1.5,
+      "log_ratio_db": 5.5880148294022565
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 42,
+      "rt60": 0.3,
+      "log_ratio_db": 0.3354184756637458
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 42,
+      "rt60": 0.6,
+      "log_ratio_db": 1.677588398358156
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 42,
+      "rt60": 0.9,
+      "log_ratio_db": 5.025856827396247
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 42,
+      "rt60": 1.2,
+      "log_ratio_db": 9.454947441230201
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 42,
+      "rt60": 1.5,
+      "log_ratio_db": 13.412652391284329
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 43,
+      "rt60": 0.3,
+      "log_ratio_db": 0.4178397322032431
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 43,
+      "rt60": 0.6,
+      "log_ratio_db": 2.045389054899262
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 43,
+      "rt60": 0.9,
+      "log_ratio_db": 4.092547532170984
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 43,
+      "rt60": 1.2,
+      "log_ratio_db": 7.608273042300756
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 43,
+      "rt60": 1.5,
+      "log_ratio_db": 12.421100648330441
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 44,
+      "rt60": 0.3,
+      "log_ratio_db": 0.28715519753269086
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 44,
+      "rt60": 0.6,
+      "log_ratio_db": 1.6537068428483708
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 44,
+      "rt60": 0.9,
+      "log_ratio_db": 3.9979993968699086
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 44,
+      "rt60": 1.2,
+      "log_ratio_db": 8.076870213525972
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 44,
+      "rt60": 1.5,
+      "log_ratio_db": 12.422506235932254
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 45,
+      "rt60": 0.3,
+      "log_ratio_db": 0.506165362421318
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 45,
+      "rt60": 0.6,
+      "log_ratio_db": 1.437693814321833
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 45,
+      "rt60": 0.9,
+      "log_ratio_db": 3.721693750122172
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 45,
+      "rt60": 1.2,
+      "log_ratio_db": 7.563677197476925
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 45,
+      "rt60": 1.5,
+      "log_ratio_db": 11.929698926653789
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 46,
+      "rt60": 0.3,
+      "log_ratio_db": 0.11592600441038006
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 46,
+      "rt60": 0.6,
+      "log_ratio_db": 0.8778785454876504
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 46,
+      "rt60": 0.9,
+      "log_ratio_db": 2.6716958630193677
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 46,
+      "rt60": 1.2,
+      "log_ratio_db": 6.2295524919539105
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 46,
+      "rt60": 1.5,
+      "log_ratio_db": 10.738646036413368
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 47,
+      "rt60": 0.3,
+      "log_ratio_db": 0.4294094780570528
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 47,
+      "rt60": 0.6,
+      "log_ratio_db": 2.6733786589243316
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 47,
+      "rt60": 0.9,
+      "log_ratio_db": 5.782236642986697
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 47,
+      "rt60": 1.2,
+      "log_ratio_db": 9.997645246334802
+    },
+    {
+      "corpus": "dereverb24",
+      "source": 47,
+      "rt60": 1.5,
+      "log_ratio_db": 14.653558194745003
+    }
+  ],
+  "S2": {
+    "mean_log_ratio_db": 4.7230620759202075,
+    "rt60_slope": {
+      "estimate": 8.707953749217594,
+      "ci95": [
+        7.749887892552593,
+        9.666019605882596
+      ],
+      "p": 5.301820768889308e-23,
+      "n_clusters": 48
+    },
+    "holds": true
+  },
+  "cnn": {
+    "pipeline": {
+      "mean": 0.7501538461538461,
+      "sd": 0.07612820081008012,
+      "per_seed": [
+        0.8115384615384615,
+        0.7107692307692307,
+        0.8184615384615384,
+        0.7653846153846154,
+        0.8461538461538461,
+        0.6569230769230769,
+        0.6223076923076922,
+        0.803076923076923,
+        0.78,
+        0.6869230769230769
+      ],
+      "rt60_means": {
+        "0.3": 0.7074652777777777,
+        "0.6": 0.7189583333333335,
+        "0.9": 0.7443229166666665,
+        "1.2": 0.7693055555555555,
+        "1.5": 0.7831944444444444
+      },
+      "per_recording_table": [
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.3_0",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.6_0",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.9_0",
+          "acc": 0.7833333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.2_0",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.5_0",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.3_8",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.6_8",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.9_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.2_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.5_8",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.3_10",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.6_10",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.9_10",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.2_10",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.5_10",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.3_18",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.6_18",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.9_18",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.2_18",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.5_18",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.3_23",
+          "acc": 0.7500000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.6_23",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.9_23",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.2_23",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.5_23",
+          "acc": 0.6666666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.3_24",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.6_24",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.9_24",
+          "acc": 0.775
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.2_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.5_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.3_34",
+          "acc": 0.7666666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.6_34",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.9_34",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.2_34",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.5_34",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.3_42",
+          "acc": 0.7500000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.6_42",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.9_42",
+          "acc": 0.8833333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.2_42",
+          "acc": 0.875
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.5_42",
+          "acc": 0.875
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.3_43",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.6_43",
+          "acc": 0.8166666666666668
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.9_43",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.2_43",
+          "acc": 0.8166666666666668
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.5_43",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.3_3",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.6_3",
+          "acc": 0.575
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.9_3",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.2_3",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.5_3",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.3_9",
+          "acc": 0.6333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.6_9",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.9_9",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.2_9",
+          "acc": 0.6166666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.5_9",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.3_19",
+          "acc": 0.6000000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.6_19",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.9_19",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.2_19",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.5_19",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.3_20",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.6_20",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.9_20",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.2_20",
+          "acc": 0.825
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.5_20",
+          "acc": 0.85
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.3_30",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.6_30",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.9_30",
+          "acc": 0.7166666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.2_30",
+          "acc": 0.7250000000000001
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.5_30",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.3_31",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.6_31",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.9_31",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.2_31",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.5_31",
+          "acc": 0.85
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.3_32",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.6_32",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.9_32",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.2_32",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.5_32",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.3_41",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.6_41",
+          "acc": 0.7499999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.9_41",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.2_41",
+          "acc": 0.7499999999999999
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.5_41",
+          "acc": 0.7499999999999999
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.3_45",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.6_45",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.9_45",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.2_45",
+          "acc": 0.775
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.5_45",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.3_5",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.6_5",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.9_5",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.2_5",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.5_5",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.3_15",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.6_15",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.9_15",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.2_15",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.5_15",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.3_16",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.6_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.9_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.2_16",
+          "acc": 0.775
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.5_16",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.3_17",
+          "acc": 0.6666666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.6_17",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.9_17",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.2_17",
+          "acc": 0.7166666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.5_17",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.3_21",
+          "acc": 0.6333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.6_21",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.9_21",
+          "acc": 0.7666666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.2_21",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.5_21",
+          "acc": 0.7750000000000001
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.3_27",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.6_27",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.9_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.2_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.5_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.3_29",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.6_29",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.9_29",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.2_29",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.5_29",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.3_38",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.6_38",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.9_38",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.2_38",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.5_38",
+          "acc": 0.85
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.3_40",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.6_40",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.9_40",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.2_40",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.5_40",
+          "acc": 0.9
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.3_44",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.6_44",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.9_44",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.2_44",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.5_44",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.3_2",
+          "acc": 0.6333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.6_2",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.9_2",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.2_2",
+          "acc": 0.6333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.5_2",
+          "acc": 0.6166666666666668
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.3_6",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.6_6",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.9_6",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.2_6",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.5_6",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.3_11",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.6_11",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.9_11",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.2_11",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.5_11",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.3_13",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.6_13",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.9_13",
+          "acc": 0.675
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.2_13",
+          "acc": 0.725
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.5_13",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.3_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.6_25",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.9_25",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.2_25",
+          "acc": 0.875
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.5_25",
+          "acc": 0.9
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.3_26",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.6_26",
+          "acc": 0.8166666666666668
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.9_26",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.2_26",
+          "acc": 0.8833333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.5_26",
+          "acc": 0.8833333333333332
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.3_33",
+          "acc": 0.9
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.6_33",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.9_33",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.2_33",
+          "acc": 0.9
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.5_33",
+          "acc": 0.9
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.3_35",
+          "acc": 0.7833333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.6_35",
+          "acc": 0.7166666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.9_35",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.2_35",
+          "acc": 0.9
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.5_35",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.3_39",
+          "acc": 0.7500000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.6_39",
+          "acc": 0.8099999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.9_39",
+          "acc": 0.8400000000000001
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.2_39",
+          "acc": 0.86
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.5_39",
+          "acc": 0.86
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.3_46",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.6_46",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.9_46",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.2_46",
+          "acc": 0.9
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.5_46",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.3_1",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.6_1",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.9_1",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.2_1",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.5_1",
+          "acc": 0.85
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.3_4",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.6_4",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.9_4",
+          "acc": 0.7666666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.2_4",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.5_4",
+          "acc": 0.8166666666666668
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.3_7",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.6_7",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.9_7",
+          "acc": 0.675
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.2_7",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.5_7",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.3_12",
+          "acc": 0.7166666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.6_12",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.9_12",
+          "acc": 0.7166666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.2_12",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.5_12",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.3_14",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.6_14",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.9_14",
+          "acc": 0.7375
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.2_14",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.5_14",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.3_22",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.6_22",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.9_22",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.2_22",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.5_22",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.3_28",
+          "acc": 0.7333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.6_28",
+          "acc": 0.7833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.9_28",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.2_28",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.5_28",
+          "acc": 0.8166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.3_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.6_36",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.9_36",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.2_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.5_36",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.3_37",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.6_37",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.9_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.2_37",
+          "acc": 0.7166666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.5_37",
+          "acc": 0.7166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.3_47",
+          "acc": 0.6666666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.6_47",
+          "acc": 0.6333333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.9_47",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.2_47",
+          "acc": 0.7500000000000001
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.5_47",
+          "acc": 0.8333333333333334
+        }
+      ]
+    },
+    "swap": {
+      "mean": 0.6485384615384615,
+      "sd": 0.035094406349188645,
+      "per_seed": [
+        0.6938461538461539,
+        0.6215384615384616,
+        0.6838461538461538,
+        0.6669230769230768,
+        0.6007692307692307,
+        0.6084615384615384,
+        0.6184615384615385,
+        0.6515384615384615,
+        0.6476923076923077,
+        0.6923076923076923
+      ],
+      "rt60_means": {
+        "0.3": 0.670451388888889,
+        "0.6": 0.6630555555555556,
+        "0.9": 0.6511805555555555,
+        "1.2": 0.6343229166666666,
+        "1.5": 0.622170138888889
+      },
+      "per_recording_table": [
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.3_0",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.6_0",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.9_0",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.2_0",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.5_0",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.3_8",
+          "acc": 0.525
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.6_8",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.9_8",
+          "acc": 0.525
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.2_8",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.5_8",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.3_10",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.6_10",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.9_10",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.2_10",
+          "acc": 0.55
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.5_10",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.3_18",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.6_18",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.9_18",
+          "acc": 0.55
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.2_18",
+          "acc": 0.55
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.5_18",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.3_23",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.6_23",
+          "acc": 0.5499999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.9_23",
+          "acc": 0.5499999999999999
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.2_23",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.5_23",
+          "acc": 0.5166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.3_24",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.6_24",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.9_24",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.2_24",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.5_24",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.3_34",
+          "acc": 0.6000000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.6_34",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.9_34",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.2_34",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.5_34",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.3_42",
+          "acc": 0.575
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.6_42",
+          "acc": 0.5916666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.9_42",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.2_42",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.5_42",
+          "acc": 0.5583333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.3_43",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.6_43",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.9_43",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.2_43",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.5_43",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.3_3",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.6_3",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.9_3",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.2_3",
+          "acc": 0.55
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.5_3",
+          "acc": 0.525
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.3_9",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.6_9",
+          "acc": 0.5999999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.9_9",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.2_9",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.5_9",
+          "acc": 0.5166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.3_19",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.6_19",
+          "acc": 0.5499999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.9_19",
+          "acc": 0.5499999999999999
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.2_19",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.5_19",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.3_20",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.6_20",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.9_20",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.2_20",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.5_20",
+          "acc": 0.575
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.3_30",
+          "acc": 0.7083333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.6_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.9_30",
+          "acc": 0.6333333333333332
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.2_30",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.5_30",
+          "acc": 0.6083333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.3_31",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.6_31",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.9_31",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.2_31",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.5_31",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.3_32",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.6_32",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.9_32",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.2_32",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.5_32",
+          "acc": 0.575
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.3_41",
+          "acc": 0.7000000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.6_41",
+          "acc": 0.7499999999999999
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.9_41",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.2_41",
+          "acc": 0.7333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.5_41",
+          "acc": 0.7000000000000001
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.3_45",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.6_45",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.9_45",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.2_45",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.5_45",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.3_5",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.6_5",
+          "acc": 0.7666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.9_5",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.2_5",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.5_5",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.3_15",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.6_15",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.9_15",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.2_15",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.5_15",
+          "acc": 0.55
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.3_16",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.6_16",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.9_16",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.2_16",
+          "acc": 0.725
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.5_16",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.3_17",
+          "acc": 0.6500000000000001
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.6_17",
+          "acc": 0.6333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.9_17",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.2_17",
+          "acc": 0.55
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.5_17",
+          "acc": 0.5166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.3_21",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.6_21",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.9_21",
+          "acc": 0.6416666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.2_21",
+          "acc": 0.6583333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.5_21",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.3_27",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.6_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.9_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.2_27",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.5_27",
+          "acc": 0.825
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.3_29",
+          "acc": 0.7833333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.6_29",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.9_29",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.2_29",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.5_29",
+          "acc": 0.6666666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.3_38",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.6_38",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.9_38",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.2_38",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.5_38",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.3_40",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.6_40",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.9_40",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.2_40",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.5_40",
+          "acc": 0.7666666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.3_44",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.6_44",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.9_44",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.2_44",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.5_44",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.3_2",
+          "acc": 0.6166666666666667
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.6_2",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.9_2",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.2_2",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.5_2",
+          "acc": 0.5166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.3_6",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.6_6",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.9_6",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.2_6",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.5_6",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.3_11",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.6_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.9_11",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.2_11",
+          "acc": 0.7333333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.5_11",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.3_13",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.6_13",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.9_13",
+          "acc": 0.675
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.2_13",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.5_13",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.3_25",
+          "acc": 0.675
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.6_25",
+          "acc": 0.725
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.9_25",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.2_25",
+          "acc": 0.825
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.5_25",
+          "acc": 0.775
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.3_26",
+          "acc": 0.8666666666666668
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.6_26",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.9_26",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.2_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.5_26",
+          "acc": 0.7833333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.3_33",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.6_33",
+          "acc": 0.8
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.9_33",
+          "acc": 0.8
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.2_33",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.5_33",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.3_35",
+          "acc": 0.8833333333333332
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.6_35",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.9_35",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.2_35",
+          "acc": 0.7666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.5_35",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.3_39",
+          "acc": 0.74
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.6_39",
+          "acc": 0.76
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.9_39",
+          "acc": 0.74
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.2_39",
+          "acc": 0.7100000000000001
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.5_39",
+          "acc": 0.7100000000000001
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.3_46",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.6_46",
+          "acc": 0.9
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.9_46",
+          "acc": 0.8666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.2_46",
+          "acc": 0.85
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.5_46",
+          "acc": 0.8333333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.3_1",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.6_1",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.9_1",
+          "acc": 0.65
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.2_1",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.5_1",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.3_4",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.6_4",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.9_4",
+          "acc": 0.6333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.2_4",
+          "acc": 0.6166666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.5_4",
+          "acc": 0.6166666666666667
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.3_7",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.6_7",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.9_7",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.2_7",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.5_7",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.3_12",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.6_12",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.9_12",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.2_12",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.5_12",
+          "acc": 0.6166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.3_14",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.6_14",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.9_14",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.2_14",
+          "acc": 0.6125
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.5_14",
+          "acc": 0.6125
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.3_22",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.6_22",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.9_22",
+          "acc": 0.575
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.2_22",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.5_22",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.3_28",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.6_28",
+          "acc": 0.6833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.9_28",
+          "acc": 0.6333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.2_28",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.5_28",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.3_36",
+          "acc": 0.65
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.6_36",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.9_36",
+          "acc": 0.625
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.2_36",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.5_36",
+          "acc": 0.525
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.3_37",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.6_37",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.9_37",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.2_37",
+          "acc": 0.5166666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.5_37",
+          "acc": 0.5333333333333333
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.3_47",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.6_47",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.9_47",
+          "acc": 0.5833333333333333
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.2_47",
+          "acc": 0.5666666666666667
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.5_47",
+          "acc": 0.5833333333333333
+        }
+      ]
+    }
+  },
+  "probe": {
+    "pipeline": {
+      "mean": 0.7415384615384616,
+      "per_recording_table": [
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.3_0",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.6_0",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.9_0",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.2_0",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.5_0",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.3_1",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.6_1",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.9_1",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.2_1",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.5_1",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.3_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.6_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.9_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.2_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.5_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.3_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.6_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.9_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.2_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.5_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.3_4",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.6_4",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.9_4",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.2_4",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.5_4",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.3_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.6_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.9_5",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.2_5",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.5_5",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.3_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.6_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.9_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.2_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.5_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.3_7",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.6_7",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.9_7",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.2_7",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.5_7",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.3_8",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.6_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.9_8",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.2_8",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.5_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.3_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.6_9",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.9_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.2_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.5_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.3_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.6_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.9_10",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.2_10",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.5_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.3_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.6_11",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.9_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.2_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.5_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.3_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.6_12",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.9_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.2_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.5_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.3_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.6_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.9_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.2_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.5_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.3_14",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.6_14",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.9_14",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.2_14",
+          "acc": 0.875
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.5_14",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.3_15",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.6_15",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.9_15",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.2_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.5_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.3_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.6_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.9_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.2_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.5_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.3_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.6_17",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.9_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.2_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.5_17",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.3_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.6_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.9_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.2_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.5_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.3_19",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.6_19",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.9_19",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.2_19",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.5_19",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.3_20",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.6_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.9_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.2_20",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.5_20",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.3_21",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.6_21",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.9_21",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.2_21",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.5_21",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.3_22",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.6_22",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.9_22",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.2_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.5_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.3_23",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.6_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.9_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.2_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.5_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.3_24",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.6_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.9_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.2_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.5_24",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.3_25",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.6_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.9_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.2_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.5_25",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.3_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.6_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.9_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.2_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.5_26",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.3_27",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.6_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.9_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.2_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.5_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.3_28",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.6_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.9_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.2_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.5_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.3_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.6_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.9_29",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.2_29",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.5_29",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.3_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.6_30",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.9_30",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.2_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.5_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.3_31",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.6_31",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.9_31",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.2_31",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.5_31",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.3_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.6_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.9_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.2_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.5_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.3_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.6_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.9_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.2_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.5_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.3_34",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.6_34",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.9_34",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.2_34",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.5_34",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.3_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.6_35",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.9_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.2_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.5_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.3_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.6_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.9_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.2_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.5_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.3_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.6_37",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.9_37",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.2_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.5_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.3_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.6_38",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.9_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.2_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.5_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.3_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.6_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.9_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.2_39",
+          "acc": 0.7
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.5_39",
+          "acc": 0.7
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.3_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.6_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.9_40",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.2_40",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.5_40",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.3_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.6_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.9_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.2_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.5_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.3_42",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.6_42",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.9_42",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.2_42",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.5_42",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.3_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.6_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.9_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.2_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.5_43",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.3_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.6_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.9_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.2_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.5_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.3_45",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.6_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.9_45",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.2_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.5_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.3_46",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.6_46",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.9_46",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.2_46",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.5_46",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.3_47",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.6_47",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.9_47",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.2_47",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.5_47",
+          "acc": 0.8333333333333334
+        }
+      ]
+    },
+    "swap": {
+      "mean": 0.7076923076923076,
+      "per_recording_table": [
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.3_0",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.6_0",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 0,
+          "base": "0.9_0",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.2_0",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 0,
+          "base": "1.5_0",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.3_1",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.6_1",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 1,
+          "base": "0.9_1",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.2_1",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 1,
+          "base": "1.5_1",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.3_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.6_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 2,
+          "base": "0.9_2",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.2_2",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 2,
+          "base": "1.5_2",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.3_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.6_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 3,
+          "base": "0.9_3",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.2_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 3,
+          "base": "1.5_3",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.3_4",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.6_4",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 4,
+          "base": "0.9_4",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.2_4",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 4,
+          "base": "1.5_4",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.3_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.6_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 5,
+          "base": "0.9_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.2_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 5,
+          "base": "1.5_5",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.3_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.6_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 6,
+          "base": "0.9_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.2_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 6,
+          "base": "1.5_6",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.3_7",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.6_7",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 7,
+          "base": "0.9_7",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.2_7",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 7,
+          "base": "1.5_7",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.3_8",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.6_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 8,
+          "base": "0.9_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.2_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 8,
+          "base": "1.5_8",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.3_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.6_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 9,
+          "base": "0.9_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.2_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 9,
+          "base": "1.5_9",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.3_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.6_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 10,
+          "base": "0.9_10",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.2_10",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 10,
+          "base": "1.5_10",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.3_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.6_11",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 11,
+          "base": "0.9_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.2_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 11,
+          "base": "1.5_11",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.3_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.6_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 12,
+          "base": "0.9_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.2_12",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 12,
+          "base": "1.5_12",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.3_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.6_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 13,
+          "base": "0.9_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.2_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 13,
+          "base": "1.5_13",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.3_14",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.6_14",
+          "acc": 0.875
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 14,
+          "base": "0.9_14",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.2_14",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 14,
+          "base": "1.5_14",
+          "acc": 0.625
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.3_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.6_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 15,
+          "base": "0.9_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.2_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 15,
+          "base": "1.5_15",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.3_16",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.6_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 16,
+          "base": "0.9_16",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.2_16",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 16,
+          "base": "1.5_16",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.3_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.6_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 17,
+          "base": "0.9_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.2_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 17,
+          "base": "1.5_17",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.3_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.6_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 18,
+          "base": "0.9_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.2_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 18,
+          "base": "1.5_18",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.3_19",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.6_19",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 19,
+          "base": "0.9_19",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.2_19",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 19,
+          "base": "1.5_19",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.3_20",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.6_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 20,
+          "base": "0.9_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.2_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 20,
+          "base": "1.5_20",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.3_21",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.6_21",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 21,
+          "base": "0.9_21",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.2_21",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 21,
+          "base": "1.5_21",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.3_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.6_22",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 22,
+          "base": "0.9_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.2_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 22,
+          "base": "1.5_22",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.3_23",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.6_23",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 23,
+          "base": "0.9_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.2_23",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 23,
+          "base": "1.5_23",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.3_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.6_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 24,
+          "base": "0.9_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.2_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 24,
+          "base": "1.5_24",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.3_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.6_25",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 25,
+          "base": "0.9_25",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.2_25",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 25,
+          "base": "1.5_25",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.3_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.6_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 26,
+          "base": "0.9_26",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.2_26",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 26,
+          "base": "1.5_26",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.3_27",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.6_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 27,
+          "base": "0.9_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.2_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 27,
+          "base": "1.5_27",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.3_28",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.6_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 28,
+          "base": "0.9_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.2_28",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 28,
+          "base": "1.5_28",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.3_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.6_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 29,
+          "base": "0.9_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.2_29",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 29,
+          "base": "1.5_29",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.3_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.6_30",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 30,
+          "base": "0.9_30",
+          "acc": 0.5833333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.2_30",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 30,
+          "base": "1.5_30",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.3_31",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.6_31",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 31,
+          "base": "0.9_31",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.2_31",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 31,
+          "base": "1.5_31",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.3_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.6_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 32,
+          "base": "0.9_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.2_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 32,
+          "base": "1.5_32",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.3_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.6_33",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 33,
+          "base": "0.9_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.2_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 33,
+          "base": "1.5_33",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.3_34",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.6_34",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 34,
+          "base": "0.9_34",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.2_34",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 34,
+          "base": "1.5_34",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.3_35",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.6_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 35,
+          "base": "0.9_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.2_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 35,
+          "base": "1.5_35",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.3_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.6_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 36,
+          "base": "0.9_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.2_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 36,
+          "base": "1.5_36",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.3_37",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.6_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 37,
+          "base": "0.9_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.2_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 37,
+          "base": "1.5_37",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.3_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.6_38",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 38,
+          "base": "0.9_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.2_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 38,
+          "base": "1.5_38",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.3_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.6_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 39,
+          "base": "0.9_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.2_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 39,
+          "base": "1.5_39",
+          "acc": 0.6
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.3_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.6_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 40,
+          "base": "0.9_40",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.2_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 40,
+          "base": "1.5_40",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.3_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.6_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 41,
+          "base": "0.9_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.2_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 41,
+          "base": "1.5_41",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.3_42",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.6_42",
+          "acc": 0.9166666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 42,
+          "base": "0.9_42",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.2_42",
+          "acc": 0.75
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 42,
+          "base": "1.5_42",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.3_43",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.6_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 43,
+          "base": "0.9_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.2_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 43,
+          "base": "1.5_43",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.3_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.6_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 44,
+          "base": "0.9_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.2_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 44,
+          "base": "1.5_44",
+          "acc": 1.0
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.3_45",
+          "acc": 0.75
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.6_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 45,
+          "base": "0.9_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.2_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 45,
+          "base": "1.5_45",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.3_46",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.6_46",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 46,
+          "base": "0.9_46",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.2_46",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 46,
+          "base": "1.5_46",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.3,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.3_47",
+          "acc": 0.5
+        },
+        {
+          "rt60": 0.6,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.6_47",
+          "acc": 0.8333333333333334
+        },
+        {
+          "rt60": 0.9,
+          "gain": 0.0,
+          "source": 47,
+          "base": "0.9_47",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.2,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.2_47",
+          "acc": 0.6666666666666666
+        },
+        {
+          "rt60": 1.5,
+          "gain": 0.0,
+          "source": 47,
+          "base": "1.5_47",
+          "acc": 0.5
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "computed_at": "2026-12-04T23:36:42.886975",
+    "S1": true,
+    "S2": {
+      "mean_log_ratio_db": 4.7230620759202075,
+      "rt60_slope": {
+        "estimate": 8.707953749217594,
+        "ci95": [
+          7.749887892552593,
+          9.666019605882596
+        ],
+        "p": 5.301820768889308e-23,
+        "n_clusters": 48
+      },
+      "holds": true
+    },
+    "cnn": {
+      "slopes": {
+        "pipeline": {
+          "estimate": 0.06726851851851848,
+          "ci95": [
+            0.051283601387337965,
+            0.08325343564969899
+          ],
+          "p": 5.1831889279174234e-11,
+          "n_clusters": 48
+        },
+        "swap": {
+          "estimate": -0.04176504629629642,
+          "ci95": [
+            -0.05758569152001465,
+            -0.025944401072578185
+          ],
+          "p": 2.919847670457141e-06,
+          "n_clusters": 48
+        }
+      },
+      "swap_minus_pipeline": {
+        "estimate": -0.10903356481481455,
+        "ci95": [
+          -0.13009873608242295,
+          -0.08796839354720615
+        ],
+        "p": 8.540640753736678e-14,
+        "n_clusters": 48
+      },
+      "means": {
+        "pipeline": 0.7501538461538461,
+        "swap": 0.6485384615384615
+      },
+      "H1": true,
+      "H2": false,
+      "oracle_slope_reused": {
+        "estimate": 0.14895833333333336,
+        "ci95": [
+          0.13367629859086858,
+          0.16424036807579814
+        ],
+        "p": 2.8806208596448628e-24,
+        "n_clusters": 48
+      },
+      "frac_of_oracle": {
+        "pipeline": 0.45159285159285123,
+        "swap": -0.28038073038073114
+      },
+      "descriptive": {
+        "pipeline": {
+          "by_corpus": {
+            "replication24": {
+              "estimate": 0.07210648148148134,
+              "ci95": [
+                0.04818617353598033,
+                0.09602678942698235
+              ],
+              "p": 2.312338718494674e-06,
+              "n_clusters": 24
+            },
+            "dereverb24": {
+              "estimate": 0.06243055555555538,
+              "ci95": [
+                0.039453393873407946,
+                0.08540771723770281
+              ],
+              "p": 1.0141710992086769e-05,
+              "n_clusters": 24
+            }
+          },
+          "by_room": {
+            "small": {
+              "estimate": 0.05319444444444431,
+              "ci95": [
+                0.03014218845432208,
+                0.07624670043456654
+              ],
+              "p": 0.0001855559569036746,
+              "n_clusters": 16
+            },
+            "medium": {
+              "estimate": 0.08333333333333315,
+              "ci95": [
+                0.0581413810218958,
+                0.1085252856447705
+              ],
+              "p": 3.933480747287251e-06,
+              "n_clusters": 16
+            },
+            "large": {
+              "estimate": 0.06527777777777764,
+              "ci95": [
+                0.02769889239797961,
+                0.10285666315757568
+              ],
+              "p": 0.0021281096258844116,
+              "n_clusters": 16
+            }
+          }
+        },
+        "swap": {
+          "by_corpus": {
+            "replication24": {
+              "estimate": -0.043229166666666735,
+              "ci95": [
+                -0.06755298048684139,
+                -0.01890535284649208
+              ],
+              "p": 0.0012516010544005155,
+              "n_clusters": 24
+            },
+            "dereverb24": {
+              "estimate": -0.040300925925926004,
+              "ci95": [
+                -0.06252225460708871,
+                -0.0180795972447633
+              ],
+              "p": 0.0010399368044495395,
+              "n_clusters": 24
+            }
+          },
+          "by_room": {
+            "small": {
+              "estimate": -0.025902777777777844,
+              "ci95": [
+                -0.053842666301394865,
+                0.0020371107458391734
+              ],
+              "p": 0.06683957043036834,
+              "n_clusters": 16
+            },
+            "medium": {
+              "estimate": -0.04010416666666678,
+              "ci95": [
+                -0.07095053834519628,
+                -0.009257794988137277
+              ],
+              "p": 0.014265668884987572,
+              "n_clusters": 16
+            },
+            "large": {
+              "estimate": -0.05928819444444455,
+              "ci95": [
+                -0.08684532628869832,
+                -0.03173106260019078
+              ],
+              "p": 0.0003569385400886117,
+              "n_clusters": 16
+            }
+          }
+        }
+      }
+    },
+    "probe": {
+      "slopes": {
+        "pipeline": {
+          "estimate": 0.015682870370370278,
+          "ci95": [
+            -0.03182781942458543,
+            0.06319356016532598
+          ],
+          "p": 0.5098977605439358,
+          "n_clusters": 48
+        },
+        "swap": {
+          "estimate": -0.05931712962962979,
+          "ci95": [
+            -0.09899099572585575,
+            -0.01964326353340383
+          ],
+          "p": 0.004217767215914883,
+          "n_clusters": 48
+        }
+      },
+      "swap_minus_pipeline": {
+        "estimate": -0.0749999999999998,
+        "ci95": [
+          -0.12072569622423092,
+          -0.029274303775768687
+        ],
+        "p": 0.0018515486117768503,
+        "n_clusters": 48
+      },
+      "means": {
+        "pipeline": 0.7415384615384616,
+        "swap": 0.7076923076923076
+      },
+      "H1": true,
+      "H2": false,
+      "oracle_slope_reused": {
+        "estimate": 0.22818287037037044,
+        "ci95": [
+          0.19156045441870484,
+          0.26480528632203604
+        ],
+        "p": 1.3491638932378926e-16,
+        "n_clusters": 48
+      },
+      "frac_of_oracle": {
+        "pipeline": 0.06872939386254079,
+        "swap": -0.25995434948009194
+      },
+      "descriptive": {
+        "pipeline": {
+          "by_corpus": {
+            "replication24": {
+              "estimate": 0.028356481481481344,
+              "ci95": [
+                -0.051088163057006045,
+                0.10780112601996873
+              ],
+              "p": 0.46775532029126315,
+              "n_clusters": 24
+            },
+            "dereverb24": {
+              "estimate": 0.003009259259259109,
+              "ci95": [
+                -0.055510187551661684,
+                0.0615287060701799
+              ],
+              "p": 0.9162055870487507,
+              "n_clusters": 24
+            }
+          },
+          "by_room": {
+            "small": {
+              "estimate": 0.014930555555555409,
+              "ci95": [
+                -0.07305757836186284,
+                0.10291868947297365
+              ],
+              "p": 0.7226339116112049,
+              "n_clusters": 16
+            },
+            "medium": {
+              "estimate": -0.027777777777777894,
+              "ci95": [
+                -0.13858606082035885,
+                0.08303050526480307
+              ],
+              "p": 0.600951477060507,
+              "n_clusters": 16
+            },
+            "large": {
+              "estimate": 0.059895833333333176,
+              "ci95": [
+                0.006759702440212775,
+                0.11303196422645358
+              ],
+              "p": 0.02967364500823001,
+              "n_clusters": 16
+            }
+          }
+        },
+        "swap": {
+          "by_corpus": {
+            "replication24": {
+              "estimate": -0.07812500000000003,
+              "ci95": [
+                -0.1407635081451223,
+                -0.015486491854877743
+              ],
+              "p": 0.016738000323539406,
+              "n_clusters": 24
+            },
+            "dereverb24": {
+              "estimate": -0.04050925925925935,
+              "ci95": [
+                -0.09318471460421557,
+                0.01216619608569687
+              ],
+              "p": 0.12529129754248503,
+              "n_clusters": 24
+            }
+          },
+          "by_room": {
+            "small": {
+              "estimate": -0.02256944444444457,
+              "ci95": [
+                -0.10124656891983311,
+                0.05610768003094396
+              ],
+              "p": 0.5500692510321358,
+              "n_clusters": 16
+            },
+            "medium": {
+              "estimate": -0.09895833333333347,
+              "ci95": [
+                -0.18799937918155452,
+                -0.009917287485112405
+              ],
+              "p": 0.031694120674575645,
+              "n_clusters": 16
+            },
+            "large": {
+              "estimate": -0.056423611111111216,
+              "ci95": [
+                -0.09806840007691764,
+                -0.014778822145304793
+              ],
+              "p": 0.01126876574630822,
+              "n_clusters": 16
+            }
+          }
+        }
+      }
+    },
+    "decision": "H1 held: the RT60 response arises from late-tail energy entering Stage 2's estimate",
+    "probe_agrees_on_H1": true
+  }
+}

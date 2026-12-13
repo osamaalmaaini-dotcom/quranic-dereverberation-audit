@@ -1,0 +1,1638 @@
+{
+ "set_a": [
+  {
+   "file": "R000_S5_Surah_098_Aya1_C1.wav",
+   "samples": 195815,
+   "seconds": 12.238,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_098_Aya1_C2.wav",
+   "samples": 132609,
+   "seconds": 8.288,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya1.wav",
+   "samples": 45236,
+   "seconds": 2.827,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_098_Aya1.wav",
+   "samples": 94810,
+   "seconds": 5.926,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya1_C1.wav",
+   "samples": 191478,
+   "seconds": 11.967,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya1_C2.wav",
+   "samples": 147482,
+   "seconds": 9.218,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya1_C1.wav",
+   "samples": 227419,
+   "seconds": 14.214,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya1_C2.wav",
+   "samples": 137877,
+   "seconds": 8.617,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_098_Aya1_C1.wav",
+   "samples": 218210,
+   "seconds": 13.638,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_098_Aya1_C2.wav",
+   "samples": 161247,
+   "seconds": 10.078,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_098_Aya1_C3.wav",
+   "samples": 117430,
+   "seconds": 7.339,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya2-3.wav",
+   "samples": 239812,
+   "seconds": 14.988,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya2-3.wav",
+   "samples": 40279,
+   "seconds": 2.517,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya4.wav",
+   "samples": 215645,
+   "seconds": 13.478,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya4.wav",
+   "samples": 46476,
+   "seconds": 2.905,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_098_Aya4.wav",
+   "samples": 156777,
+   "seconds": 9.799,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya4.wav",
+   "samples": 184662,
+   "seconds": 11.541,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya5.wav",
+   "samples": 159495,
+   "seconds": 9.968,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya5_C1.wav",
+   "samples": 146131,
+   "seconds": 9.133,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya5_C2.wav",
+   "samples": 126747,
+   "seconds": 7.922,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_098_Aya5_C1.wav",
+   "samples": 207899,
+   "seconds": 12.994,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_098_Aya5_C2.wav",
+   "samples": 86754,
+   "seconds": 5.422,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya5.wav",
+   "samples": 49264,
+   "seconds": 3.079,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_098_Aya5.wav",
+   "samples": 125793,
+   "seconds": 7.862,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya5_C3.wav",
+   "samples": 173508,
+   "seconds": 10.844,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya6_C1.wav",
+   "samples": 257413,
+   "seconds": 16.088,
+   "windows": 7,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_098_Aya6_C1.wav",
+   "samples": 150592,
+   "seconds": 9.412,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya6_C1.wav",
+   "samples": 231355,
+   "seconds": 14.46,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya6_C2.wav",
+   "samples": 145035,
+   "seconds": 9.065,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya6_C2.wav",
+   "samples": 132766,
+   "seconds": 8.298,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_098_Aya6_C2.wav",
+   "samples": 52581,
+   "seconds": 3.286,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya6.wav",
+   "samples": 42065,
+   "seconds": 2.629,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_098_Aya6.wav",
+   "samples": 46447,
+   "seconds": 2.903,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya6_C3.wav",
+   "samples": 48199,
+   "seconds": 3.012,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya7_C1.wav",
+   "samples": 181335,
+   "seconds": 11.333,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya7_C2.wav",
+   "samples": 145902,
+   "seconds": 9.119,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_098_Aya7.wav",
+   "samples": 50024,
+   "seconds": 3.127,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_098_Aya7.wav",
+   "samples": 55235,
+   "seconds": 3.452,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_098_Aya7.wav",
+   "samples": 52108,
+   "seconds": 3.257,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya7.wav",
+   "samples": 72951,
+   "seconds": 4.559,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya8_C1.wav",
+   "samples": 253050,
+   "seconds": 15.816,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya8_C2.wav",
+   "samples": 151436,
+   "seconds": 9.465,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya8_C1.wav",
+   "samples": 220602,
+   "seconds": 13.788,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_098_Aya8_C2.wav",
+   "samples": 146242,
+   "seconds": 9.14,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya8_C3.wav",
+   "samples": 106583,
+   "seconds": 6.661,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya8_C5.wav",
+   "samples": 115879,
+   "seconds": 7.242,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_098_Aya8_C4.wav",
+   "samples": 96669,
+   "seconds": 6.042,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_098_Aya8.wav",
+   "samples": 106371,
+   "seconds": 6.648,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C7.wav",
+   "samples": 133792,
+   "seconds": 8.362,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C1.wav",
+   "samples": 155057,
+   "seconds": 9.691,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_066_Aya8_C1.wav",
+   "samples": 196701,
+   "seconds": 12.294,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_066_Aya8_C2..wav",
+   "samples": 199359,
+   "seconds": 12.46,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C2.wav",
+   "samples": 227712,
+   "seconds": 14.232,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C3.wav",
+   "samples": 148855,
+   "seconds": 9.303,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C4.wav",
+   "samples": 229484,
+   "seconds": 14.343,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_066_Aya8_C5.wav",
+   "samples": 122274,
+   "seconds": 7.642,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C5.wav",
+   "samples": 145310,
+   "seconds": 9.082,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_066_Aya8_C6.wav",
+   "samples": 124045,
+   "seconds": 7.753,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_066_Aya8_C6.wav",
+   "samples": 145311,
+   "seconds": 9.082,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_105_Aya1.wav",
+   "samples": 138515,
+   "seconds": 8.657,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_105_Aya1.wav",
+   "samples": 177299,
+   "seconds": 11.081,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_105_Aya1_C1.wav",
+   "samples": 247941,
+   "seconds": 15.496,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_105_Aya1_C2.wav",
+   "samples": 133667,
+   "seconds": 8.354,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_105_Aya2.wav",
+   "samples": 116238,
+   "seconds": 7.265,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_105_Aya2.wav",
+   "samples": 132630,
+   "seconds": 8.289,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_105_Aya3.wav",
+   "samples": 134120,
+   "seconds": 8.383,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_105_Aya3.wav",
+   "samples": 147532,
+   "seconds": 9.221,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_105_Aya3.wav",
+   "samples": 132630,
+   "seconds": 8.289,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_105_Aya4.wav",
+   "samples": 201180,
+   "seconds": 12.574,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_105_Aya4.wav",
+   "samples": 178827,
+   "seconds": 11.177,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S9_Surah_105_Aya4.wav",
+   "samples": 207141,
+   "seconds": 12.946,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_105_Aya5.wav",
+   "samples": 150513,
+   "seconds": 9.407,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya1.wav",
+   "samples": 56155,
+   "seconds": 3.51,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_094_Aya1.wav",
+   "samples": 172518,
+   "seconds": 10.782,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_094_Aya2.wav",
+   "samples": 74969,
+   "seconds": 4.686,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya2.wav",
+   "samples": 82758,
+   "seconds": 5.172,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya3.wav",
+   "samples": 68640,
+   "seconds": 4.29,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_094_Aya4.wav",
+   "samples": 59878,
+   "seconds": 3.742,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya4.wav",
+   "samples": 58418,
+   "seconds": 3.651,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya5.wav",
+   "samples": 86166,
+   "seconds": 5.385,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_094_Aya5.wav",
+   "samples": 100770,
+   "seconds": 6.298,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya6.wav",
+   "samples": 86166,
+   "seconds": 5.385,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_094_Aya6.wav",
+   "samples": 99797,
+   "seconds": 6.237,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_094_Aya7-8.wav",
+   "samples": 167290,
+   "seconds": 10.456,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_113_Aya1.wav",
+   "samples": 81330,
+   "seconds": 5.083,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_113_Aya1.wav",
+   "samples": 81330,
+   "seconds": 5.083,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_113_Aya1.wav",
+   "samples": 95618,
+   "seconds": 5.976,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_113_Aya1_C1.wav",
+   "samples": 243985,
+   "seconds": 15.249,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_113_Aya1_C2.wav",
+   "samples": 79074,
+   "seconds": 4.942,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_113_Aya3.wav",
+   "samples": 119591,
+   "seconds": 7.474,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_113_Aya3.wav",
+   "samples": 132007,
+   "seconds": 8.25,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_113_Aya5.wav",
+   "samples": 130949,
+   "seconds": 8.184,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_113_Aya5.wav",
+   "samples": 152620,
+   "seconds": 9.539,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_113_Aya4.wav",
+   "samples": 144372,
+   "seconds": 9.023,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_103_Aya2.wav",
+   "samples": 101211,
+   "seconds": 6.326,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_103_Aya2.wav",
+   "samples": 135362,
+   "seconds": 8.46,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_103_Aya3.wav",
+   "samples": 247750,
+   "seconds": 15.484,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_103_Aya1.wav",
+   "samples": 24503,
+   "seconds": 1.531,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_103_Aya1_C1.wav",
+   "samples": 164360,
+   "seconds": 10.273,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_103_Aya1_C2.wav",
+   "samples": 249122,
+   "seconds": 15.57,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  }
+ ],
+ "set_b": [
+  {
+   "file": "R000_S1_Surah_101_Aya1.wav",
+   "samples": 53294,
+   "seconds": 3.331,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_101_Aya1.wav",
+   "samples": 41989,
+   "seconds": 2.624,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_101_Aya1_C1.wav",
+   "samples": 244665,
+   "seconds": 15.292,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_101_Aya1_C2.wav",
+   "samples": 39163,
+   "seconds": 2.448,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya2-4.wav",
+   "samples": 221388,
+   "seconds": 13.837,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_101_Aya2-4.wav",
+   "samples": 201120,
+   "seconds": 12.57,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_101_Aya2-4.wav",
+   "samples": 254128,
+   "seconds": 15.883,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya5.wav",
+   "samples": 150450,
+   "seconds": 9.403,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya6.wav",
+   "samples": 130182,
+   "seconds": 8.136,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya7.wav",
+   "samples": 97442,
+   "seconds": 6.09,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_101_Aya7.wav",
+   "samples": 45213,
+   "seconds": 2.826,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya8.wav",
+   "samples": 116151,
+   "seconds": 7.259,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_101_Aya8.wav",
+   "samples": 141096,
+   "seconds": 8.819,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya9.wav",
+   "samples": 81851,
+   "seconds": 5.116,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_101_Aya9.wav",
+   "samples": 33520,
+   "seconds": 2.095,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_101_Aya9.wav",
+   "samples": 66261,
+   "seconds": 4.141,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya10.wav",
+   "samples": 74836,
+   "seconds": 4.677,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_101_Aya10.wav",
+   "samples": 80292,
+   "seconds": 5.018,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_101_Aya10.wav",
+   "samples": 137977,
+   "seconds": 8.624,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_101_Aya11.wav",
+   "samples": 50670,
+   "seconds": 3.167,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_101_Aya11.wav",
+   "samples": 67040,
+   "seconds": 4.19,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_101_Aya2-4.wav",
+   "samples": 212060,
+   "seconds": 13.254,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S10_Surah_101_Aya2-4.wav",
+   "samples": 222079,
+   "seconds": 13.88,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S10_Surah_101_Aya7.wav",
+   "samples": 85919,
+   "seconds": 5.37,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya1.wav",
+   "samples": 102164,
+   "seconds": 6.385,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_109_Aya1.wav",
+   "samples": 71515,
+   "seconds": 4.47,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_109_Aya1_C1.wav",
+   "samples": 240722,
+   "seconds": 15.045,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_109_Aya1_C2.wav",
+   "samples": 88116,
+   "seconds": 5.507,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya2.wav",
+   "samples": 98333,
+   "seconds": 6.146,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya3.wav",
+   "samples": 135367,
+   "seconds": 8.46,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_109_Aya3.wav",
+   "samples": 196665,
+   "seconds": 12.292,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya4.wav",
+   "samples": 114934,
+   "seconds": 7.183,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_109_Aya4.wav",
+   "samples": 151969,
+   "seconds": 9.498,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya5.wav",
+   "samples": 153245,
+   "seconds": 9.578,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_109_Aya5.wav",
+   "samples": 196665,
+   "seconds": 12.292,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_109_Aya6.wav",
+   "samples": 113657,
+   "seconds": 7.104,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_109_Aya6.wav",
+   "samples": 91948,
+   "seconds": 5.747,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S9_Surah_109_Aya6.wav",
+   "samples": 93225,
+   "seconds": 5.827,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_109_Aya6.wav",
+   "samples": 111103,
+   "seconds": 6.944,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_114_Aya1.wav",
+   "samples": 127276,
+   "seconds": 7.955,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_114_Aya1.wav",
+   "samples": 96730,
+   "seconds": 6.046,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_114_Aya1.wav",
+   "samples": 146623,
+   "seconds": 9.164,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_114_Aya1.wav",
+   "samples": 138477,
+   "seconds": 8.655,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_114_Aya1_C1.wav",
+   "samples": 160773,
+   "seconds": 10.048,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_114_Aya1_C2.wav",
+   "samples": 223899,
+   "seconds": 13.994,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_114_Aya2.wav",
+   "samples": 102238,
+   "seconds": 6.39,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_114_Aya3.wav",
+   "samples": 109438,
+   "seconds": 6.84,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_114_Aya3.wav",
+   "samples": 113037,
+   "seconds": 7.065,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_114_Aya4.wav",
+   "samples": 153582,
+   "seconds": 9.599,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_114_Aya5.wav",
+   "samples": 170041,
+   "seconds": 10.628,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_114_Aya6.wav",
+   "samples": 131349,
+   "seconds": 8.209,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_114_Aya6.wav",
+   "samples": 127785,
+   "seconds": 7.987,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_114_Aya6.wav",
+   "samples": 158841,
+   "seconds": 9.928,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_097_Aya1.wav",
+   "samples": 129228,
+   "seconds": 8.077,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_097_Aya1.wav",
+   "samples": 136523,
+   "seconds": 8.533,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_097_Aya2.wav",
+   "samples": 89626,
+   "seconds": 5.602,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_097_Aya2.wav",
+   "samples": 88584,
+   "seconds": 5.537,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_097_Aya2.wav",
+   "samples": 147986,
+   "seconds": 9.249,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_097_Aya3.wav",
+   "samples": 112553,
+   "seconds": 7.035,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_097_Aya3.wav",
+   "samples": 127143,
+   "seconds": 7.946,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_097_Aya3.wav",
+   "samples": 115679,
+   "seconds": 7.23,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_097_Aya4.wav",
+   "samples": 210516,
+   "seconds": 13.157,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_097_Aya5.wav",
+   "samples": 102132,
+   "seconds": 6.383,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_097_Aya5.wav",
+   "samples": 99005,
+   "seconds": 6.188,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_097_Aya5.wav",
+   "samples": 96559,
+   "seconds": 6.035,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S10_Surah_097_Aya1.wav",
+   "samples": 151547,
+   "seconds": 9.472,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_111_Aya1.wav",
+   "samples": 127232,
+   "seconds": 7.952,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_111_Aya1.wav",
+   "samples": 135643,
+   "seconds": 8.478,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_111_Aya1.wav",
+   "samples": 165085,
+   "seconds": 10.318,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_111_Aya2.wav",
+   "samples": 106104,
+   "seconds": 6.631,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_111_Aya2.wav",
+   "samples": 136167,
+   "seconds": 8.51,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S6_Surah_111_Aya2.wav",
+   "samples": 159156,
+   "seconds": 9.947,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_111_Aya2.wav",
+   "samples": 194527,
+   "seconds": 12.158,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_111_Aya3.wav",
+   "samples": 127232,
+   "seconds": 7.952,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_111_Aya3.wav",
+   "samples": 114613,
+   "seconds": 7.163,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_111_Aya3.wav",
+   "samples": 110408,
+   "seconds": 6.901,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_111_Aya4.wav",
+   "samples": 111459,
+   "seconds": 6.966,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_111_Aya4.wav",
+   "samples": 124077,
+   "seconds": 7.755,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_111_Aya5.wav",
+   "samples": 150365,
+   "seconds": 9.398,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya1.wav",
+   "samples": 76240,
+   "seconds": 4.765,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_095_Aya1.wav",
+   "samples": 248828,
+   "seconds": 15.552,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya2-3.wav",
+   "samples": 59606,
+   "seconds": 3.725,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya4.wav",
+   "samples": 149013,
+   "seconds": 9.313,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_095_Aya4.wav",
+   "samples": 158717,
+   "seconds": 9.92,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya5.wav",
+   "samples": 144162,
+   "seconds": 9.01,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_095_Aya5.wav",
+   "samples": 153172,
+   "seconds": 9.573,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S2_Surah_095_Aya6.wav",
+   "samples": 186440,
+   "seconds": 11.652,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya6.wav",
+   "samples": 110201,
+   "seconds": 6.888,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S3_Surah_095_Aya6.wav",
+   "samples": 141390,
+   "seconds": 8.837,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_095_Aya6.wav",
+   "samples": 112280,
+   "seconds": 7.018,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_095_Aya7-8.wav",
+   "samples": 217878,
+   "seconds": 13.617,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_110_Aya1.wav",
+   "samples": 106283,
+   "seconds": 6.643,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S7_Surah_110_Aya1.wav",
+   "samples": 117556,
+   "seconds": 7.347,
+   "windows": 2,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_110_Aya1.wav",
+   "samples": 153788,
+   "seconds": 9.612,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_110_Aya1_C1.wav",
+   "samples": 159982,
+   "seconds": 9.999,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_110_Aya1_C2.wav",
+   "samples": 209592,
+   "seconds": 13.1,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_110_Aya2-3_C1.wav",
+   "samples": 179937,
+   "seconds": 11.246,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_110_Aya2-3_C2.wav",
+   "samples": 238753,
+   "seconds": 14.922,
+   "windows": 6,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_112_Aya1.wav",
+   "samples": 64277,
+   "seconds": 4.017,
+   "windows": 1,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_112_Aya1_C1.wav",
+   "samples": 210319,
+   "seconds": 13.145,
+   "windows": 5,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S4_Surah_112_Aya1_C2.wav",
+   "samples": 172889,
+   "seconds": 10.806,
+   "windows": 4,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S1_Surah_112_Aya2-3.wav",
+   "samples": 131895,
+   "seconds": 8.243,
+   "windows": 3,
+   "padded": false,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S8_Surah_112_Aya4.wav",
+   "samples": 49015,
+   "seconds": 3.063,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  },
+  {
+   "file": "R000_S5_Surah_112_Aya4.wav",
+   "samples": 42695,
+   "seconds": 2.668,
+   "windows": 1,
+   "padded": true,
+   "cache_used": true
+  }
+ ]
+}

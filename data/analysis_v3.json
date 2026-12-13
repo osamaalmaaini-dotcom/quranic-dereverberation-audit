@@ -1,0 +1,880 @@
+{
+ "phase1_padding": {
+  "predictions": {
+   "written_at": "2026-09-29T11:51:25.795848",
+   "items": [
+    "code inspection (documentation, not a prediction): the pipeline is applied to the full unpadded recording (audit_v2.get_processed); zero-padding happens afterwards in window_audio_fixed, identically for both arms; noise floor and subtraction magnitude are computed on the unpadded recording (cmd_phase6)",
+    "synthetic, unpadded sources only: pipeline noise-gain coefficient positive with CI excluding 0; pipeline RT60 coefficient CI includes 0; oracle RT60 coefficient positive with CI excluding 0",
+    "AQQD excluding padded recordings: seed-averaged noise-floor r stays >= 0.6 in both sets; mean per-recording accuracy changes by less than 3 points"
+   ],
+   "decision_rule": "Phase 1 passes if all three hold; any failure is reported as is"
+  },
+  "results": {
+   "padding_order": "pipeline applied to the unpadded recording; padding after processing, identical for both arms; noise floor and subtraction magnitude on unpadded audio",
+   "synthetic_short_sources": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "synthetic_padded_per_source": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25,
+    "5": 25
+   },
+   "synthetic": {
+    "pipeline_regen": {
+     "all": {
+      "n": 200,
+      "n_sources": 8,
+      "anova": {
+       "C(rt60)": {
+        "F": 2.2527057368780734,
+        "p": 0.06532238058998725,
+        "eta2p": 0.04896898347160027
+       },
+       "C(gain)": {
+        "F": 66.24173961146704,
+        "p": 4.971847262039916e-34,
+        "eta2p": 0.6022428579224062
+       },
+       "C(rt60):C(gain)": {
+        "F": 0.5297549705509101,
+        "p": 0.928812288821084,
+        "eta2p": 0.04619719121196619
+       }
+      },
+      "mixed": {
+       "rt60_c": {
+        "est": -0.022361111111111477,
+        "ci": [
+         -0.07150245154792877,
+         0.026780229325705812
+        ],
+        "p": 0.37247041445455964
+       },
+       "gain_c": {
+        "est": 0.07907817297850568,
+        "ci": [
+         0.0631537204292269,
+         0.09500262552778446
+        ],
+        "p": 2.183783784581861e-22
+       },
+       "rt60_c:gain_c": {
+        "est": 0.004899138519276705,
+        "ci": [
+         -0.03263515609498471,
+         0.04243343313353812
+        ],
+        "p": 0.7980875297153907
+       }
+      }
+     },
+     "unpadded_only": {
+      "n": 75,
+      "n_sources": 3,
+      "anova": {
+       "C(rt60)": {
+        "F": 0.7208937378568202,
+        "p": 0.5817349689635968,
+        "eta2p": 0.054526853641717644
+       },
+       "C(gain)": {
+        "F": 45.68801374981317,
+        "p": 4.134283434814748e-16,
+        "eta2p": 0.7851791254854419
+       },
+       "C(rt60):C(gain)": {
+        "F": 0.5581751606635801,
+        "p": 0.8995951227919138,
+        "eta2p": 0.15154727546626273
+       }
+      },
+      "mixed": {
+       "rt60_c": {
+        "est": -0.005185185185184834,
+        "ci": [
+         -0.06631058653486259,
+         0.05594021616449292
+        ],
+        "p": 0.8679514808450203
+       },
+       "gain_c": {
+        "est": 0.0996844080518594,
+        "ci": [
+         0.070353675774765,
+         0.12901514032895378
+        ],
+        "p": 2.7160226371858364e-11
+       },
+       "rt60_c:gain_c": {
+        "est": 0.00442113044467185,
+        "ci": [
+         -0.06471206852299677,
+         0.07355432941234047
+        ],
+        "p": 0.9002532266395247
+       }
+      }
+     }
+    },
+    "oracle": {
+     "all": {
+      "n": 200,
+      "n_sources": 8,
+      "anova": {
+       "C(rt60)": {
+        "F": 87.89600610497287,
+        "p": 8.153569745592444e-41,
+        "eta2p": 0.6676693711078914
+       },
+       "C(gain)": {
+        "F": 8.626948323833764,
+        "p": 2.231891308200958e-06,
+        "eta2p": 0.16470887670842274
+       },
+       "C(rt60):C(gain)": {
+        "F": 0.5016613090575059,
+        "p": 0.9440194616830625,
+        "eta2p": 0.043854728113702834
+       }
+      },
+      "mixed": {
+       "rt60_c": {
+        "est": 0.18229166666666669,
+        "ci": [
+         0.14506009415957785,
+         0.21952323917375552
+        ],
+        "p": 8.287093214866019e-22
+       },
+       "gain_c": {
+        "est": -0.02572287615148414,
+        "ci": [
+         -0.032488867068177635,
+         -0.018956885234790645
+        ],
+        "p": 9.237494747454641e-14
+       },
+       "rt60_c:gain_c": {
+        "est": 0.009240304787899452,
+        "ci": [
+         -0.006707288740902387,
+         0.02518789831670129
+        ],
+        "p": 0.2561088500070031
+       }
+      }
+     },
+     "unpadded_only": {
+      "n": 75,
+      "n_sources": 3,
+      "anova": {
+       "C(rt60)": {
+        "F": 37.95178912865335,
+        "p": 1.4048569364842747e-14,
+        "eta2p": 0.752238717082467
+       },
+       "C(gain)": {
+        "F": 6.597650915050543,
+        "p": 0.0002410911639953548,
+        "eta2p": 0.3454692383056936
+       },
+       "C(rt60):C(gain)": {
+        "F": 0.18000546298825498,
+        "p": 0.9997501178797836,
+        "eta2p": 0.054464497866669535
+       }
+      },
+      "mixed": {
+       "rt60_c": {
+        "est": 0.1861111111111116,
+        "ci": [
+         0.12221338976533755,
+         0.25000883245688565
+        ],
+        "p": 1.1386168089274114e-08
+       },
+       "gain_c": {
+        "est": -0.03399863527806208,
+        "ci": [
+         -0.04232803498170932,
+         -0.02566923557441484
+        ],
+        "p": 1.2430970967961783e-15
+       },
+       "rt60_c:gain_c": {
+        "est": -0.0005212479623943355,
+        "ci": [
+         -0.02015383134126827,
+         0.019111335416479597
+        ],
+        "p": 0.958498948117287
+       }
+      }
+     }
+    }
+   },
+   "aqqd": {
+    "set_a": {
+     "all": {
+      "n": 100,
+      "mean_per_recording_acc": 0.7985083333333335,
+      "r_seed_averaged": 0.700712286805511,
+      "r_mean_of_seeds": 0.36628965120448564
+     },
+     "unpadded_only": {
+      "n": 85,
+      "mean_per_recording_acc": 0.809421568627451,
+      "r_seed_averaged": 0.7343758585031653,
+      "r_mean_of_seeds": 0.39085421091074046
+     }
+    },
+    "set_b": {
+     "all": {
+      "n": 104,
+      "mean_per_recording_acc": 0.791161858974359,
+      "r_seed_averaged": 0.7285430660709029,
+      "r_mean_of_seeds": 0.4146071328460696
+     },
+     "unpadded_only": {
+      "n": 95,
+      "mean_per_recording_acc": 0.7940087719298247,
+      "r_seed_averaged": 0.7202173192377114,
+      "r_mean_of_seeds": 0.40635438808385443
+     }
+    }
+   },
+   "computed_at": "2026-09-29T11:51:45.441083"
+  }
+ },
+ "phase2_reverberation": {
+  "predictions": {
+   "written_at": "2026-09-29T11:54:27.351824",
+   "disclosure": "not blind: the 95% CI of the pipeline RT60 slope ([-0.072, +0.027]) and the oracle slope (+0.182) were already known",
+   "sesoi": "25% of the oracle RT60 slope (0.25 x 0.182 = 0.046 accuracy per second), fixed before computing the tests",
+   "items": [
+    "gain = 0 column: pipeline RT60 slope CI includes 0; oracle RT60 slope positive with CI excluding 0",
+    "two-sided TOST (alpha 0.05, 90% CI within +-SESOI): expected to FAIL on the lower side, because the pipeline slope's 90% lower bound (about -0.064) lies below -0.046",
+    "one-sided non-superiority (is the pipeline's slope smaller than +SESOI?): expected to PASS; the upper 95% bound is about 15% of the oracle slope",
+    "bootstrap over bases: ratio pipeline/oracle slope CI entirely below 0.25"
+   ]
+  },
+  "results": {
+   "sesoi_per_s": 0.04557,
+   "gain0": {
+    "pipeline": {
+     "levels": {
+      "0.3": {
+       "mean": 0.6260416666666666,
+       "ci": [
+        0.5731883751144607,
+        0.6788949582188725
+       ],
+       "n": 8
+      },
+      "0.6": {
+       "mean": 0.6604166666666667,
+       "ci": [
+        0.5901783116139228,
+        0.7306550217194105
+       ],
+       "n": 8
+      },
+      "0.9": {
+       "mean": 0.6447916666666667,
+       "ci": [
+        0.5719188046284295,
+        0.7176645287049038
+       ],
+       "n": 8
+      },
+      "1.2": {
+       "mean": 0.6500000000000001,
+       "ci": [
+        0.5634636132640526,
+        0.7365363867359477
+       ],
+       "n": 8
+      },
+      "1.5": {
+       "mean": 0.6552083333333334,
+       "ci": [
+        0.5591815700080506,
+        0.7512350966586162
+       ],
+       "n": 8
+      }
+     },
+     "slope": 0.015972222222222252,
+     "slope_ci": [
+      -0.016773338762406987,
+      0.048717783206851495
+     ],
+     "p": 0.33906877836059013
+    },
+    "oracle": {
+     "levels": {
+      "0.3": {
+       "mean": 0.5729166666666667,
+       "ci": [
+        0.51289892418095,
+        0.6329344091523835
+       ],
+       "n": 8
+      },
+      "0.6": {
+       "mean": 0.7041666666666666,
+       "ci": [
+        0.6602621421829862,
+        0.748071191150347
+       ],
+       "n": 8
+      },
+      "0.9": {
+       "mean": 0.75625,
+       "ci": [
+        0.7029639125854784,
+        0.8095360874145215
+       ],
+       "n": 8
+      },
+      "1.2": {
+       "mean": 0.7895833333333333,
+       "ci": [
+        0.743258143621618,
+        0.8359085230450486
+       ],
+       "n": 8
+      },
+      "1.5": {
+       "mean": 0.7916666666666666,
+       "ci": [
+        0.736056485592133,
+        0.8472768477412003
+       ],
+       "n": 8
+      }
+     },
+     "slope": 0.17430555555555566,
+     "slope_ci": [
+      0.13279143014121908,
+      0.21581968096989224
+     ],
+     "p": 1.8829475994500972e-16
+    }
+   },
+   "equivalence": {
+    "pipeline_slope": -0.022361111111111477,
+    "pipeline_se": 0.025072573182179834,
+    "ci90": [
+     -0.06360182404682618,
+     0.018879601824603236
+    ],
+    "ci95": [
+     -0.07150245154792877,
+     0.026780229325705812
+    ],
+    "oracle_slope": 0.18229166666666669,
+    "oracle_se": 0.018996049315582696,
+    "tost_two_sided": {
+     "p_lower": 0.17730916544748287,
+     "p_upper": 0.0033704612216648713,
+     "p": 0.17730916544748287,
+     "equivalent": false
+    },
+    "non_superiority": {
+     "p": 0.0033704612216648713,
+     "passed": true
+    },
+    "upper95_as_fraction_of_oracle": 0.146908686586729
+   },
+   "bootstrap_ratio": {
+    "n": 10000,
+    "median": -0.1244242266534307,
+    "ci95": [
+     -0.36981414126106155,
+     0.14549132341508847
+    ],
+    "ci_one_sided_upper95": 0.09732201607107102
+   },
+   "late_fraction_dose_response": {
+    "pipeline": {
+     "slope_per_unit_late_fraction": -0.035694165558252056,
+     "ci": [
+      -0.13324597874611413,
+      0.06185764762961002
+     ],
+     "p": 0.4732815714810711,
+     "by_level": {
+      "0.06417081059788392": 0.8497916666666665,
+      "0.2696333868775219": 0.82875,
+      "0.4524013767099042": 0.8677083333333332,
+      "0.5752142945237512": 0.8341666666666665,
+      "0.6586677742015571": 0.8135416666666668
+     }
+    },
+    "oracle": {
+     "slope_per_unit_late_fraction": 0.3706661497693723,
+     "ci": [
+      0.30228579642334374,
+      0.43904650311540083
+     ],
+     "p": 2.2976819315779458e-26,
+     "by_level": {
+      "0.06417081059788392": 0.545625,
+      "0.2696333868775219": 0.6566666666666666,
+      "0.4524013767099042": 0.70375,
+      "0.5752142945237512": 0.745625,
+      "0.6586677742015571": 0.7745833333333333
+     }
+    }
+   },
+   "late_fraction_by_rt60": {
+    "0.3": 0.06417081059788392,
+    "0.6": 0.2696333868775219,
+    "0.9": 0.4524013767099042,
+    "1.2": 0.5752142945237512,
+    "1.5": 0.6586677742015571
+   },
+   "computed_at": "2026-09-29T11:55:27.681535"
+  }
+ },
+ "phase3_statistics": {
+  "predictions": {
+   "written_at": "2026-09-29T11:55:44.063055",
+   "items": [
+    "recording-level bootstrap 95% CIs (10,000 resamples of seed-averaged per-recording accuracy) are wider than the seed-based CIs but every headline accuracy except Wiener stays clearly above 0.50",
+    "bootstrap CIs over recordings for every correlation in Table 3 exclude 0",
+    "cross-corpus model (corpus as a FIXED effect, not a random effect: 3 corpora cannot support a variance component): common noise-floor slope positive with CI excluding 0; noise-floor x corpus interaction not needed to keep the slope positive in every corpus",
+    "Holm correction over all confirmatory tests: no conclusion changes"
+   ],
+   "deviation_from_plan": "the plan asked for a binomial per-window model with a random corpus intercept; per-window predictions were not stored and 3 corpora cannot support a random effect, so this phase fits (a) OLS on seed-averaged per-recording accuracy with corpus fixed effects and (b) a linear mixed model on per-recording x seed accuracy with a random intercept per recording, seed and corpus as fixed effects"
+  },
+  "results": {
+   "accuracy_ci": {
+    "primary|full_pipeline": {
+     "seed_mean": 0.8576691331923889,
+     "seed_ci95": [
+      0.8306666246376695,
+      0.8846716417471083
+     ],
+     "per_recording_mean": 0.810921378968254,
+     "recording_bootstrap_ci95": [
+      0.7661887710813493,
+      0.8553061135912701
+     ],
+     "n_recordings": 48
+    },
+    "primary|stage1_only": {
+     "seed_mean": 0.5002272727272727,
+     "seed_ci95": [
+      0.4987797101245734,
+      0.5016748353299721
+     ],
+     "per_recording_mean": 0.4999565972222222,
+     "recording_bootstrap_ci95": [
+      0.498828125,
+      0.5010416666666666
+     ],
+     "n_recordings": 48
+    },
+    "primary|stage2_only": {
+     "seed_mean": 0.8750314607872749,
+     "seed_ci95": [
+      0.845896393818897,
+      0.9041665277556528
+     ],
+     "per_recording_mean": 0.8314583333333333,
+     "recording_bootstrap_ci95": [
+      0.7905450768849207,
+      0.8700809461805555
+     ],
+     "n_recordings": 48
+    },
+    "primary|stage3_only": {
+     "seed_mean": 0.5220869827846571,
+     "seed_ci95": [
+      0.5153525572898018,
+      0.5288214082795125
+     ],
+     "per_recording_mean": 0.5230233134920635,
+     "recording_bootstrap_ci95": [
+      0.5173249937996032,
+      0.5291356646825397
+     ],
+     "n_recordings": 48
+    },
+    "primary|stage4_only": {
+     "seed_mean": 0.5,
+     "seed_ci95": [
+      0.5,
+      0.5
+     ],
+     "per_recording_mean": 0.5,
+     "recording_bootstrap_ci95": [
+      0.5,
+      0.5
+     ],
+     "n_recordings": 48
+    },
+    "primary|stages_1_3_4": {
+     "seed_mean": 0.5422188664049129,
+     "seed_ci95": [
+      0.5310915452792959,
+      0.5533461875305299
+     ],
+     "per_recording_mean": 0.543139880952381,
+     "recording_bootstrap_ci95": [
+      0.531906001984127,
+      0.5556102430555555
+     ],
+     "n_recordings": 48
+    },
+    "set_a|full_pipeline": {
+     "seed_mean": 0.8100438340151956,
+     "seed_ci95": [
+      0.7643621293819906,
+      0.8557255386484007
+     ],
+     "per_recording_mean": 0.7985083333333336,
+     "recording_bootstrap_ci95": [
+      0.776508125,
+      0.8206922916666669
+     ],
+     "n_recordings": 100
+    },
+    "set_b|full_pipeline": {
+     "seed_mean": 0.8075407268170427,
+     "seed_ci95": [
+      0.7669391364773563,
+      0.848142317156729
+     ],
+     "per_recording_mean": 0.791161858974359,
+     "recording_bootstrap_ci95": [
+      0.7675721153846156,
+      0.8151524439102564
+     ],
+     "n_recordings": 104
+    },
+    "primary|wiener": {
+     "seed_mean": 0.5032613510520487,
+     "seed_ci95": [
+      0.5011583737187264,
+      0.505364328385371
+     ],
+     "per_recording_mean": 0.5031994047619047,
+     "recording_bootstrap_ci95": [
+      0.501531498015873,
+      0.5051401289682539
+     ],
+     "n_recordings": 48
+    },
+    "primary|boll": {
+     "seed_mean": 0.5527929628511024,
+     "seed_ci95": [
+      0.5352697353000656,
+      0.5703161904021391
+     ],
+     "per_recording_mean": 0.5535850694444444,
+     "recording_bootstrap_ci95": [
+      0.5443152901785714,
+      0.5630581597222222
+     ],
+     "n_recordings": 48
+    },
+    "primary|wpe_10_taps": {
+     "seed_mean": 0.5601469847981477,
+     "seed_ci95": [
+      0.5488374387120077,
+      0.5714565308842877
+     ],
+     "per_recording_mean": 0.5620089285714286,
+     "recording_bootstrap_ci95": [
+      0.5428617931547619,
+      0.5836287822420635
+     ],
+     "n_recordings": 48
+    },
+    "primary|wpe_100_taps": {
+     "seed_mean": 0.5919863082653779,
+     "seed_ci95": [
+      0.5701947798592324,
+      0.6137778366715234
+     ],
+     "per_recording_mean": 0.6003993055555555,
+     "recording_bootstrap_ci95": [
+      0.5879598524305556,
+      0.6128113839285714
+     ],
+     "n_recordings": 48
+    }
+   },
+   "correlations": {
+    "primary": {
+     "noise_floor_db": {
+      "r_seed_averaged": 0.7258838096739079,
+      "boot_ci95_seed_averaged": [
+       0.6340118227315448,
+       0.813230581840745
+      ],
+      "r_mean_of_seeds": 0.5390120791077708,
+      "boot_ci95_mean_of_seeds": [
+       0.44343853529859084,
+       0.6314586798283274
+      ],
+      "p_seed_averaged": 5.288202075516475e-09
+     },
+     "subtraction_magnitude": {
+      "r_seed_averaged": 0.7811122839075713,
+      "boot_ci95_seed_averaged": [
+       0.6560124790194732,
+       0.874653927898793
+      ],
+      "r_mean_of_seeds": 0.5830969605380529,
+      "boot_ci95_mean_of_seeds": [
+       0.45485644199041003,
+       0.688690165670167
+      ],
+      "p_seed_averaged": 5.7659525139281274e-11
+     }
+    },
+    "set_a": {
+     "noise_floor_db": {
+      "r_seed_averaged": 0.700712286805511,
+      "boot_ci95_seed_averaged": [
+       0.5984222435118098,
+       0.7908632012436541
+      ],
+      "r_mean_of_seeds": 0.36628965120448564,
+      "boot_ci95_mean_of_seeds": [
+       0.2977936885277062,
+       0.43191246120677496
+      ],
+      "p_seed_averaged": 4.836743482637317e-16
+     },
+     "subtraction_magnitude": {
+      "r_seed_averaged": 0.6270748177079469,
+      "boot_ci95_seed_averaged": [
+       0.5296099834417632,
+       0.721046371342116
+      ],
+      "r_mean_of_seeds": 0.32830156153757845,
+      "boot_ci95_mean_of_seeds": [
+       0.26552900277512903,
+       0.3941824205190884
+      ],
+      "p_seed_averaged": 2.9503018805144863e-12
+     }
+    },
+    "set_b": {
+     "noise_floor_db": {
+      "r_seed_averaged": 0.7285430660709029,
+      "boot_ci95_seed_averaged": [
+       0.6403511777478926,
+       0.8042174354222122
+      ],
+      "r_mean_of_seeds": 0.4146071328460696,
+      "boot_ci95_mean_of_seeds": [
+       0.3479387529818892,
+       0.47887244682646923
+      ],
+      "p_seed_averaged": 1.8661250646280353e-18
+     },
+     "subtraction_magnitude": {
+      "r_seed_averaged": 0.6349481273752842,
+      "boot_ci95_seed_averaged": [
+       0.5431117320520547,
+       0.724049889234344
+      ],
+      "r_mean_of_seeds": 0.36215629987268866,
+      "boot_ci95_mean_of_seeds": [
+       0.2970474188613149,
+       0.4251490844969781
+      ],
+      "p_seed_averaged": 4.5356915976027005e-13
+     }
+    }
+   },
+   "cross_corpus": {
+    "ols_common_slope": {
+     "est": 0.008951586703697346,
+     "ci": [
+      0.00784776324280388,
+      0.010055410164590812
+     ],
+     "p": 5.6845550774547504e-40
+    },
+    "interaction_test": {
+     "F": 2.5708587350829086,
+     "p": 0.078523274942487
+    },
+    "per_corpus_slopes": {
+     "primary": {
+      "slope": 0.010524602240770436,
+      "ci": [
+       0.007564859002818715,
+       0.013484345478722157
+      ]
+     },
+     "set_a": {
+      "slope": 0.007536362667994495,
+      "ci": [
+       0.0059981624507407785,
+       0.009074562885248211
+      ]
+     },
+     "set_b": {
+      "slope": 0.009682653230021723,
+      "ci": [
+       0.007894680864955171,
+       0.011470625595088275
+      ]
+     }
+    },
+    "mixed_seed_level": {
+     "est": 0.0089515867036968,
+     "ci": [
+      0.007673632581882718,
+      0.01022954082551088
+     ],
+     "p": 6.824652023574297e-43,
+     "recording_variance": 0.007362376501558282,
+     "residual_variance": 0.03452969128572884
+    },
+    "units": "accuracy (0-1) per dB of noise floor"
+   },
+   "holm": {
+    "cross-corpus common noise-floor slope > 0": {
+     "p": 5.6845550774547504e-40,
+     "p_holm": 9.095288123927601e-39,
+     "reject": true
+    },
+    "synthetic: noise gain raises pipeline accuracy (mixed)": {
+     "p": 2.183783784581924e-22,
+     "p_holm": 3.275675676872886e-21,
+     "reject": true
+    },
+    "synthetic: oracle rises with RT60 (mixed)": {
+     "p": 8.287093214863994e-22,
+     "p_holm": 1.1601930500809593e-20,
+     "reject": true
+    },
+    "noise floor r, Set B": {
+     "p": 1.8661250646280353e-18,
+     "p_holm": 2.425962584016446e-17,
+     "reject": true
+    },
+    "noise floor r, Set A": {
+     "p": 4.836743482637317e-16,
+     "p_holm": 5.8040921791647805e-15,
+     "reject": true
+    },
+    "subtraction r, Set B": {
+     "p": 4.5356915976027005e-13,
+     "p_holm": 4.989260757362971e-12,
+     "reject": true
+    },
+    "subtraction r, Set A": {
+     "p": 2.9503018805144863e-12,
+     "p_holm": 2.950301880514486e-11,
+     "reject": true
+    },
+    "subtraction r, primary": {
+     "p": 5.7659525139281274e-11,
+     "p_holm": 5.189357262535315e-10,
+     "reject": true
+    },
+    "primary full pipeline > chance (seeds)": {
+     "p": 1.2552142722878725e-10,
+     "p_holm": 1.004171417830298e-09,
+     "reject": true
+    },
+    "Stage 2 alone > chance (seeds)": {
+     "p": 1.619983692828029e-10,
+     "p_holm": 1.1339885849796203e-09,
+     "reject": true
+    },
+    "Stage 2 removal lowers accuracy (paired t)": {
+     "p": 1.2052998633744858e-09,
+     "p_holm": 7.231799180246914e-09,
+     "reject": true
+    },
+    "noise floor r, primary": {
+     "p": 5.288202075516475e-09,
+     "p_holm": 2.6441010377582375e-08,
+     "reject": true
+    },
+    "Set B > chance (seeds)": {
+     "p": 1.7670370795305407e-08,
+     "p_holm": 7.068148318122163e-08,
+     "reject": true
+    },
+    "Set A > chance (seeds)": {
+     "p": 4.607032599220466e-08,
+     "p_holm": 1.38210977976614e-07,
+     "reject": true
+    },
+    "Stage 3 alone > chance (seeds)": {
+     "p": 2.010362206082122e-05,
+     "p_holm": 4.020724412164244e-05,
+     "reject": true
+    },
+    "synthetic: pipeline RT60 slope < 25% of oracle (non-superiority)": {
+     "p": 0.0033704612216648713,
+     "p_holm": 0.0033704612216648713,
+     "reject": true
+    }
+   },
+   "claims_of_no_effect_not_in_holm": {
+    "pipeline RT60 slope (mixed, two-sided)": 0.37247041445456597,
+    "beta 0.001 vs 0.1 (paired over seeds)": 0.831992431350935
+   },
+   "computed_at": "2026-09-29T11:57:26.771241"
+  }
+ },
+ "phase3b_binomial_mixed": {
+  "n_rows": 2520,
+  "n_trials": 15800,
+  "glm_cluster_robust": {
+   "logit_slope_per_dB": 0.06005886418965935,
+   "ci95": [
+    0.051388261669795376,
+    0.06872946670952332
+   ],
+   "p": 5.5482812385006665e-42,
+   "odds_ratio_per_10dB": 1.823191691600368,
+   "or10_ci95": [
+    1.6717694504997809,
+    1.988329158262153
+   ]
+  },
+  "glm_slope_by_corpus_wald": {
+   "stat": 1.4250778978516538,
+   "p": 0.49039752124724945
+  },
+  "bayes_mixed_glm": {
+   "logit_slope_per_dB": 0.06338612712174863,
+   "cred95": [
+    0.05969474373255134,
+    0.06707751051094592
+   ],
+   "odds_ratio_per_10dB": 1.8848745580226187,
+   "vc_sd": {
+    "rec": 0.5615697233593928,
+    "seed": 0.26463797336980904
+   },
+   "corpus_effects": {
+    "C(corpus)[T.set_a]": 0.581326251961971,
+    "C(corpus)[T.set_b]": 0.5958504357424329
+   },
+   "note": "variational Bayes (statsmodels fit_vb); corpus fixed (3 levels cannot support a variance component)",
+   "converged": false
+  },
+  "primary_estimate": "glm_cluster_robust (converged); VB mixed model reported as a consistency check only (did not converge)"
+ }
+}
