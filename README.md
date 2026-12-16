@@ -1,5 +1,7 @@
 # Stage-wise audit of a four-stage dereverberation pipeline for Qur'anic recitation
 
+> **Supplementary material** for the manuscript *Assessing Dereverberation Preprocessing of Qur'anic Recitation for Automated Analysis* (IEEE Open Journal of the Computer Society, manuscript OJCS-2026-12-1331): [Almaaini-supp.pdf](Almaaini-supp.pdf) — Supplementary Figures S1–S5 and Tables S1–S27.
+
 Code and results for the study of what the four-stage dereverberation pipeline of Al Maaini et al. (*Information* 17(7):714, 2026) changes in recorded Qur'anic recitation. Authors: O. Al Maaini, K. Al Ruqeishi and K. Hayat, University of Nizwa, Oman.
 
 The study equalises the energy of seven frequency bands in every analysis window, then tests with two instruments (a CNN trained from scratch and a frozen PANNs CNN14 with a linear probe) whether the processed recording can be told from the original. Energy-only models, negative controls, unit tests and an oracle that removes only the late reverberant tail bound what the test can see.
